@@ -1,6 +1,6 @@
 {
   "name": "ProPhotoSkills",
-  "version": "1.2",
+  "version": "1.3",
   "domain": "https://prophotoskills.com",
   "language": "de",
   "languages": [
@@ -38,7 +38,7 @@
       "url": "https://prophotoskills.com/ja/"
     }
   ],
-  "language_note": "Startseite, 9 Module und 6 Artikel in allen 8 Sprachen (gleiche Seitennamen, hreflang); Footer-Seiten und Systemseiten nur Deutsch.",
+  "language_note": "Startseite, 9 Module, 6 Artikel, About Us und Shop in allen 8 Sprachen (gleiche Seitennamen, hreflang); FAQ, PPS System und Guidelines auf Deutsch und Englisch; Rechtstexte Deutsch und Englisch; Systemseiten nur Deutsch.",
   "type": "Brand Root – Professionelle Fotografie Weiterbildung, international",
   "author": {
     "name": "Eric P.",

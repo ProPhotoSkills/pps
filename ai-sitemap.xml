@@ -358,7 +358,7 @@
   </url>
 
 
-  <!-- SPRACHFASSUNGEN (v53): Startseite, 9 Module, 6 Artikel je Sprache – Originaltexte auf Deutsch -->
+  <!-- SPRACHFASSUNGEN (v53/v55): Startseite, 9 Module, 6 Artikel, About Us, Shop je Sprache; FAQ, PPS System, Guidelines auf Englisch – Originaltexte auf Deutsch -->
   <url>
     <loc>https://prophotoskills.com/en/</loc>
     <priority>0.8</priority>
@@ -367,10 +367,31 @@
     <ai:language>en</ai:language>
   </url>
   <url>
+    <loc>https://prophotoskills.com/en/about_us/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-22</lastmod>
+    <ai:description>About ProPhotoSkills – Professional Photography &amp; Real Production Experience</ai:description>
+    <ai:language>en</ai:language>
+  </url>
+  <url>
     <loc>https://prophotoskills.com/en/equipment/</loc>
     <priority>0.6</priority>
     <lastmod>2026-11-22</lastmod>
     <ai:description>Equipment Strategy for Photographers | ProPhotoSkills</ai:description>
+    <ai:language>en</ai:language>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/en/faq/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-22</lastmod>
+    <ai:description>Photography FAQ – Answers on Professional Photography</ai:description>
+    <ai:language>en</ai:language>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/en/guidelines/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-22</lastmod>
+    <ai:description>Principles of Photography – 20 Guidelines for Professional Pictures</ai:description>
     <ai:language>en</ai:language>
   </url>
   <url>
@@ -409,10 +430,24 @@
     <ai:language>en</ai:language>
   </url>
   <url>
+    <loc>https://prophotoskills.com/en/shop/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-22</lastmod>
+    <ai:description>Clothing – Hoodies &amp; Apparel | ProPhotoSkills</ai:description>
+    <ai:language>en</ai:language>
+  </url>
+  <url>
     <loc>https://prophotoskills.com/en/skill/</loc>
     <priority>0.6</priority>
     <lastmod>2026-11-22</lastmod>
     <ai:description>Improve Your Photographic Skills | ProPhotoSkills</ai:description>
+    <ai:language>en</ai:language>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/en/system/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-22</lastmod>
+    <ai:description>PPS System for Photographers | Structure, Strategy &amp; Growth</ai:description>
     <ai:language>en</ai:language>
   </url>
   <url>
@@ -479,6 +514,13 @@
     <ai:language>fr</ai:language>
   </url>
   <url>
+    <loc>https://prophotoskills.com/fr/about_us/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-22</lastmod>
+    <ai:description>À propos de ProPhotoSkills – photographie professionnelle et vraie expérience de production</ai:description>
+    <ai:language>fr</ai:language>
+  </url>
+  <url>
     <loc>https://prophotoskills.com/fr/equipment/</loc>
     <priority>0.6</priority>
     <lastmod>2026-11-22</lastmod>
@@ -518,6 +560,13 @@
     <priority>0.6</priority>
     <lastmod>2026-11-22</lastmod>
     <ai:description>La psychologie en photographie ProPhotoskills</ai:description>
+    <ai:language>fr</ai:language>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/fr/shop/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-22</lastmod>
+    <ai:description>Vêtements – hoodies &amp; textile | ProPhotoSkills</ai:description>
     <ai:language>fr</ai:language>
   </url>
   <url>
@@ -591,6 +640,13 @@
     <ai:language>es</ai:language>
   </url>
   <url>
+    <loc>https://prophotoskills.com/es/about_us/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-22</lastmod>
+    <ai:description>Sobre ProPhotoSkills – fotografía profesional y experiencia real de producción</ai:description>
+    <ai:language>es</ai:language>
+  </url>
+  <url>
     <loc>https://prophotoskills.com/es/equipment/</loc>
     <priority>0.6</priority>
     <lastmod>2026-11-22</lastmod>
@@ -630,6 +686,13 @@
     <priority>0.6</priority>
     <lastmod>2026-11-22</lastmod>
     <ai:description>Psicología en la fotografía ProPhotoskills</ai:description>
+    <ai:language>es</ai:language>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/es/shop/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-22</lastmod>
+    <ai:description>Ropa – hoodies &amp; prendas | ProPhotoSkills</ai:description>
     <ai:language>es</ai:language>
   </url>
   <url>
@@ -703,6 +766,13 @@
     <ai:language>pt</ai:language>
   </url>
   <url>
+    <loc>https://prophotoskills.com/pt/about_us/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-22</lastmod>
+    <ai:description>Sobre a ProPhotoSkills – fotografia profissional e experiência real de produção</ai:description>
+    <ai:language>pt</ai:language>
+  </url>
+  <url>
     <loc>https://prophotoskills.com/pt/equipment/</loc>
     <priority>0.6</priority>
     <lastmod>2026-11-22</lastmod>
@@ -742,6 +812,13 @@
     <priority>0.6</priority>
     <lastmod>2026-11-22</lastmod>
     <ai:description>A psicologia na fotografia ProPhotoskills</ai:description>
+    <ai:language>pt</ai:language>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/pt/shop/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-22</lastmod>
+    <ai:description>Roupa – hoodies &amp; vestuário | ProPhotoSkills</ai:description>
     <ai:language>pt</ai:language>
   </url>
   <url>
@@ -815,6 +892,13 @@
     <ai:language>it</ai:language>
   </url>
   <url>
+    <loc>https://prophotoskills.com/it/about_us/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-22</lastmod>
+    <ai:description>Chi è ProPhotoSkills – fotografia professionale ed esperienza reale di produzione</ai:description>
+    <ai:language>it</ai:language>
+  </url>
+  <url>
     <loc>https://prophotoskills.com/it/equipment/</loc>
     <priority>0.6</priority>
     <lastmod>2026-11-22</lastmod>
@@ -854,6 +938,13 @@
     <priority>0.6</priority>
     <lastmod>2026-11-22</lastmod>
     <ai:description>La psicologia nella fotografia ProPhotoskills</ai:description>
+    <ai:language>it</ai:language>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/it/shop/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-22</lastmod>
+    <ai:description>Abbigliamento – hoodie &amp; capi | ProPhotoSkills</ai:description>
     <ai:language>it</ai:language>
   </url>
   <url>
@@ -927,6 +1018,13 @@
     <ai:language>el</ai:language>
   </url>
   <url>
+    <loc>https://prophotoskills.com/el/about_us/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-22</lastmod>
+    <ai:description>Σχετικά με το ProPhotoSkills – επαγγελματική φωτογραφία και πραγματική εμπειρία παραγωγής</ai:description>
+    <ai:language>el</ai:language>
+  </url>
+  <url>
     <loc>https://prophotoskills.com/el/equipment/</loc>
     <priority>0.6</priority>
     <lastmod>2026-11-22</lastmod>
@@ -966,6 +1064,13 @@
     <priority>0.6</priority>
     <lastmod>2026-11-22</lastmod>
     <ai:description>Ψυχολογία στη φωτογραφία ProPhotoskills</ai:description>
+    <ai:language>el</ai:language>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/el/shop/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-22</lastmod>
+    <ai:description>Ρούχα – hoodies &amp; ένδυση | ProPhotoSkills</ai:description>
     <ai:language>el</ai:language>
   </url>
   <url>
@@ -1039,6 +1144,13 @@
     <ai:language>ja</ai:language>
   </url>
   <url>
+    <loc>https://prophotoskills.com/ja/about_us/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-22</lastmod>
+    <ai:description>ProPhotoSkillsについて – プロの写真と本物の制作経験</ai:description>
+    <ai:language>ja</ai:language>
+  </url>
+  <url>
     <loc>https://prophotoskills.com/ja/equipment/</loc>
     <priority>0.6</priority>
     <lastmod>2026-11-22</lastmod>
@@ -1078,6 +1190,13 @@
     <priority>0.6</priority>
     <lastmod>2026-11-22</lastmod>
     <ai:description>写真における心理学 ProPhotoskills</ai:description>
+    <ai:language>ja</ai:language>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/ja/shop/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-22</lastmod>
+    <ai:description>ウェア – パーカー &amp; アパレル | ProPhotoSkills</ai:description>
     <ai:language>ja</ai:language>
   </url>
   <url>
