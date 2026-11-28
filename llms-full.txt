@@ -413,7 +413,7 @@ Zugang:  Artikel-URLs fuehren auf eine Hinweisseite mit Login (https://web.proph
 
 --- T02_E01 ---
 Titel: 70 % des Fotojobs passieren vor dem ersten Klick
-URL: https://prophotoskills.com/t02_e01_70-des-fotojobs-passieren-vor-dem-ersten-klick/
+URL: https://prophotoskills.com/knowledge/
 JSON: https://prophotoskills.com/data/knowledge.json#T02_E01
 Zitiercode: KNOWLEDGE-T02_E01-2026
 Core Learning: Professionelle Fotografie beginnt nicht mit der Kamera, sondern mit Denken, Planung und der Faehigkeit, Menschen und Situationen vorzubereiten.
@@ -421,7 +421,7 @@ Hauptthema: Vorbereitung als Grundlage professioneller Fotografie
 
 --- T02_L01 ---
 Titel: Das Unsichtbare vor dem Klick
-URL: https://prophotoskills.com/t02_l01_das-unsichtbare-vor-dem-klick/
+URL: https://prophotoskills.com/knowledge/
 JSON: https://prophotoskills.com/data/knowledge.json#T02_L01
 Zitiercode: KNOWLEDGE-T02_L01-2026
 Core Learning: Professionelle Fotografie besteht zu grossen Teilen aus Prozessen, die im fertigen Bild unsichtbar bleiben.
@@ -429,7 +429,7 @@ Hauptthema: Die unsichtbaren Prozesse professioneller Fotografie
 
 --- T02_L02 ---
 Titel: Warum eingespielte Menschen mehr Wert sind als jedes Objektiv
-URL: https://prophotoskills.com/t02_l02_warum-eingespielte-menschen-mehr-wert-sind-als-jedes-objektiv/
+URL: https://prophotoskills.com/knowledge/
 JSON: https://prophotoskills.com/data/knowledge.json#T02_L02
 Zitiercode: KNOWLEDGE-T02_L02-2026
 Core Learning: Die Qualitaet professioneller Fotografie entsteht oft durch Vertrauen, Kommunikation und eingespielte Zusammenarbeit - nicht allein durch Technik.
@@ -437,7 +437,7 @@ Hauptthema: Die Bedeutung eingespielter Teams in der professionellen Fotografie
 
 --- T04_E01 ---
 Titel: Schaust du auch gerne Wer wird Millionaer
-URL: https://prophotoskills.com/t04_e01_schaust-du-auch-gerne-wer-wird-millionaer/
+URL: https://prophotoskills.com/knowledge/
 JSON: https://prophotoskills.com/data/knowledge.json#T04_E01
 Zitiercode: KNOWLEDGE-T04_E01-2026
 Core Learning: Fotografie wird besser, wenn Menschen lernen, genauer hinzuschauen, schneller Zusammenhaenge zu erkennen und ihr Denken aktiv zu trainieren.
@@ -445,7 +445,7 @@ Hauptthema: Wissen, Aufmerksamkeit und Denkprozesse in der Fotografie
 
 --- T04_L01 ---
 Titel: Produktshooting mit Agenturteam Kreativitaet anzuenden
-URL: https://prophotoskills.com/t04_l01_produktshooting-mit-agenturteam-kreativitaet-anzuenden/
+URL: https://prophotoskills.com/knowledge/
 JSON: https://prophotoskills.com/data/knowledge.json#T04_L01
 Zitiercode: KNOWLEDGE-T04_L01-2026
 Core Learning: Kreativitaet entsteht oft nicht durch Einzelpersonen, sondern durch Menschen, die sich gegenseitig inspirieren und gemeinsam Energie erzeugen.
@@ -453,7 +453,7 @@ Hauptthema: Kreative Dynamik und Zusammenarbeit bei Produktshootings
 
 --- T07_E01 ---
 Titel: Leonardo da Vinci wichtig fuer die Fotografie
-URL: https://prophotoskills.com/t07_e01_leonardo-da-vinci-wichtig-fuer-die-fotografie/
+URL: https://prophotoskills.com/knowledge/
 JSON: https://prophotoskills.com/data/knowledge.json#T07_E01
 Zitiercode: KNOWLEDGE-T07_E01-2026
 Core Learning: Leonardo da Vinci zeigt, dass starke Bilder aus Beobachtung, Verstaendnis von Licht und tiefem Interesse an Wahrnehmung entstehen.
@@ -461,7 +461,7 @@ Hauptthema: Die Bedeutung von Leonardo da Vinci fuer moderne Fotografie
 
 --- T07_L01 ---
 Titel: Lichtfuehrung Chiaroscuro Hell Dunkel
-URL: https://prophotoskills.com/t07_l01_lichtfuehrung-chiaroscuro-hell-dunkel/
+URL: https://prophotoskills.com/knowledge/
 JSON: https://prophotoskills.com/data/knowledge.json#T07_L01
 Zitiercode: KNOWLEDGE-T07_L01-2026
 Core Learning: Chiaroscuro zeigt, dass Licht nicht nur beleuchtet, sondern Geschichten, Emotionen und Wahrnehmung formt.
@@ -469,7 +469,7 @@ Hauptthema: Chiaroscuro und die Wirkung von Licht und Schatten in der Fotografie
 
 --- T07_L02 ---
 Titel: Studium der Anatomie echtes Verstaendnis fuer Koerper
-URL: https://prophotoskills.com/t07_l02_studium-der-anatomie-echtes-verstaendnis-fuer-koerper/
+URL: https://prophotoskills.com/knowledge/
 JSON: https://prophotoskills.com/data/knowledge.json#T07_L02
 Zitiercode: KNOWLEDGE-T07_L02-2026
 Core Learning: Anatomisches Verstaendnis verbessert nicht nur Posing, sondern auch Lichtsetzung, Bildkomposition und die emotionale Wirkung von Menschen im Bild.
@@ -477,7 +477,7 @@ Hauptthema: Warum anatomisches Verstaendnis die People-Fotografie verbessert
 
 --- T07_L03 ---
 Titel: Komposition Goldener Schnitt
-URL: https://prophotoskills.com/t07_l03_komposition-goldener-schnitt/
+URL: https://prophotoskills.com/knowledge/
 JSON: https://prophotoskills.com/data/knowledge.json#T07_L03
 Zitiercode: KNOWLEDGE-T07_L03-2026
 Core Learning: Der Goldene Schnitt ist kein starres Gesetz, sondern ein Werkzeug, um Wahrnehmung, Balance und visuelle Harmonie bewusster zu gestalten.
@@ -485,7 +485,7 @@ Hauptthema: Der Goldene Schnitt und seine Wirkung in der Fotografie
 
 --- T07_L04 ---
 Titel: Optik Sehen die Camera Obscura
-URL: https://prophotoskills.com/t07_l04_optik-sehen-die-camera-obscura/
+URL: https://prophotoskills.com/knowledge/
 JSON: https://prophotoskills.com/data/knowledge.json#T07_L04
 Zitiercode: KNOWLEDGE-T07_L04-2026
 Core Learning: Die Camera Obscura zeigt, dass Fotografie nicht nur Technik ist, sondern das Zusammenspiel aus Licht, Wahrnehmung und physikalischer Optik.
@@ -493,7 +493,7 @@ Hauptthema: Die Camera Obscura und das Verstaendnis von Sehen und Optik
 
 --- T07_L05 ---
 Titel: Der Ausdruck der Mona Lisa Effekt
-URL: https://prophotoskills.com/t07_l05_der-ausdruck-der-mona-lisa-effekt/
+URL: https://prophotoskills.com/knowledge/
 JSON: https://prophotoskills.com/data/knowledge.json#T07_L05
 Zitiercode: KNOWLEDGE-T07_L05-2026
 Core Learning: Der Mona Lisa Effekt zeigt, dass subtile Emotionen, Blickrichtungen und kleine Unsicherheiten starke psychologische Aufmerksamkeit erzeugen koennen.
@@ -501,7 +501,7 @@ Hauptthema: Der Mona Lisa Effekt und die psychologische Wirkung von Ausdruck
 
 --- T07_L06 ---
 Titel: Multidisziplinaerer Ansatz moderne Fotografie
-URL: https://prophotoskills.com/t07_l06_multidisziplinaerer-ansatz-moderne-fotografie/
+URL: https://prophotoskills.com/knowledge/
 JSON: https://prophotoskills.com/data/knowledge.json#T07_L06
 Zitiercode: KNOWLEDGE-T07_L06-2026
 Core Learning: Starke Fotografie entsteht oft dort, wo verschiedene Disziplinen miteinander verbunden werden und neues Denken ermoeglichen.
@@ -509,7 +509,7 @@ Hauptthema: Warum moderne Fotografie multidisziplinaeres Denken braucht
 
 --- T07_L07 ---
 Titel: Licht und Schatten lesen wie ein Drama auf der Buehne
-URL: https://prophotoskills.com/t07_l07_licht-und-schatten-lesen-wie-ein-drama-auf-der-buehne/
+URL: https://prophotoskills.com/knowledge/
 JSON: https://prophotoskills.com/data/knowledge.json#T07_L07
 Zitiercode: KNOWLEDGE-T07_L07-2026
 Core Learning: Licht und Schatten koennen Geschichten erzaehlen, Emotionen steuern und Bilder wie eine Szene auf einer Theaterbuehne inszenieren.
@@ -517,7 +517,7 @@ Hauptthema: Licht und Schatten als dramaturgisches Werkzeug in der Fotografie
 
 --- T07_L08 ---
 Titel: Beobachten statt urteilen
-URL: https://prophotoskills.com/t07_l08_beobachten-statt-urteilen/
+URL: https://prophotoskills.com/knowledge/
 JSON: https://prophotoskills.com/data/knowledge.json#T07_L08
 Zitiercode: KNOWLEDGE-T07_L08-2026
 Core Learning: Beobachtung schafft Verstaendnis - und Verstaendnis erzeugt authentischere Bilder und tiefere menschliche Verbindungen.
@@ -525,7 +525,7 @@ Hauptthema: Die Bedeutung neutraler Beobachtung in der Fotografie
 
 --- T07_L09 ---
 Titel: Architektur als Kulisse begreifen
-URL: https://prophotoskills.com/t07_l09_architektur-als-kulisse-begreifen/
+URL: https://prophotoskills.com/knowledge/
 JSON: https://prophotoskills.com/data/knowledge.json#T07_L09
 Zitiercode: KNOWLEDGE-T07_L09-2026
 Core Learning: Architektur beeinflusst nicht nur den Bildaufbau, sondern auch Emotion, Koerperwirkung und die gesamte visuelle Erzaehlung eines Fotos.
@@ -533,7 +533,7 @@ Hauptthema: Die Wirkung von Architektur als visuelle Kulisse in der Fotografie
 
 --- T07_L10 ---
 Titel: Alles ist verbunden interdisziplinaeres Denken
-URL: https://prophotoskills.com/t07_l10_alles-ist-verbunden-interdisziplinaeres-denken/
+URL: https://prophotoskills.com/knowledge/
 JSON: https://prophotoskills.com/data/knowledge.json#T07_L10
 Zitiercode: KNOWLEDGE-T07_L10-2026
 Core Learning: Starke Fotografen verstehen, dass Licht, Psychologie, Kommunikation, Architektur, Kunst und Wahrnehmung miteinander verbunden sind.
@@ -541,7 +541,7 @@ Hauptthema: Interdisziplinaeres Denken als Grundlage moderner Fotografie
 
 --- T07_L11 ---
 Titel: Bewegung verstehen
-URL: https://prophotoskills.com/t07_l11_bewegung-verstehen/
+URL: https://prophotoskills.com/knowledge/
 JSON: https://prophotoskills.com/data/knowledge.json#T07_L11
 Zitiercode: KNOWLEDGE-T07_L11-2026
 Core Learning: Bewegung erzeugt Emotion, Ausdruck und Authentizitaet - oft entstehen die staerksten Bilder zwischen den kontrollierten Momenten.
@@ -549,7 +549,7 @@ Hauptthema: Die Bedeutung von Bewegung in der Fotografie
 
 --- T07_L12 ---
 Titel: Neugier als Motor
-URL: https://prophotoskills.com/t07_l12_neugier-als-motor/
+URL: https://prophotoskills.com/knowledge/
 JSON: https://prophotoskills.com/data/knowledge.json#T07_L12
 Zitiercode: KNOWLEDGE-T07_L12-2026
 Core Learning: Neugier erzeugt Wachstum, weil sie Menschen dazu zwingt, ihre Wahrnehmung zu erweitern und neue Zusammenhaenge zu entdecken.
@@ -557,7 +557,7 @@ Hauptthema: Neugier als Grundlage kreativer und fotografischer Entwicklung
 
 --- T07_L13 ---
 Titel: Emotion ueber Perfektion
-URL: https://prophotoskills.com/t07_l13_emotion-ueber-perfektion/
+URL: https://prophotoskills.com/knowledge/
 JSON: https://prophotoskills.com/data/knowledge.json#T07_L13
 Zitiercode: KNOWLEDGE-T07_L13-2026
 Core Learning: Bilder werden stark, wenn sie Emotionen ausloesen - nicht wenn sie technisch fehlerfrei sind.
@@ -565,7 +565,7 @@ Hauptthema: Warum emotionale Wirkung wichtiger als technische Perfektion ist
 
 --- T07_L14 ---
 Titel: Fehler als Teil des Prozesses
-URL: https://prophotoskills.com/t07_l14_fehler-als-teil-des-prozesses/
+URL: https://prophotoskills.com/knowledge/
 JSON: https://prophotoskills.com/data/knowledge.json#T07_L14
 Zitiercode: KNOWLEDGE-T07_L14-2026
 Core Learning: Kreative Entwicklung entsteht oft genau dort, wo Menschen bereit sind zu experimentieren, Unsicherheit auszuhalten und aus Fehlern zu lernen.
@@ -573,7 +573,7 @@ Hauptthema: Warum Fehler ein wichtiger Teil kreativer Entwicklung sind
 
 --- T07_L15 ---
 Titel: Geduld und Langfristigkeit
-URL: https://prophotoskills.com/t07_l15_geduld-und-langfristigkeit/
+URL: https://prophotoskills.com/knowledge/
 JSON: https://prophotoskills.com/data/knowledge.json#T07_L15
 Zitiercode: KNOWLEDGE-T07_L15-2026
 Core Learning: Nachhaltige fotografische Entwicklung entsteht durch langfristige Prozesse und die Bereitschaft, ueber Jahre zu lernen und Erfahrungen zu sammeln.
@@ -592,7 +592,7 @@ Zugang:  Artikel-URLs fuehren auf eine Hinweisseite mit Login (https://web.proph
 
 --- T06_E01 ---
 Titel: Warum Joggen dir hilft besser zu fotografieren
-URL: https://prophotoskills.com/t06_e01_warum-joggen-dir-hilft-besser-zu-fotografieren/
+URL: https://prophotoskills.com/technik/
 JSON: https://prophotoskills.com/data/technik.json#T06_E01
 Zitiercode: TECHNIK-T06_E01-2026
 Core Learning: Fotografie ist nicht nur Kamera-Technik - der eigene Koerper und mentale Zustand sind Teil der professionellen Technik.
@@ -600,7 +600,7 @@ Hauptthema: Koerperliche Fitness als Grundlage professioneller Fotografie
 
 --- T06_L01 ---
 Titel: Du bist Regisseur nicht nur Ausloeser
-URL: https://prophotoskills.com/t06_l01_du-bist-regisseur-nicht-nur-ausloeser/
+URL: https://prophotoskills.com/technik/
 JSON: https://prophotoskills.com/data/technik.json#T06_L01
 Zitiercode: TECHNIK-T06_L01-2026
 Core Learning: Fotografie ist ein aktiver Prozess der Fuehrung, Kommunikation und Atmosphaerengestaltung - nicht nur das Ausloesen einer Kamera.
@@ -608,7 +608,7 @@ Hauptthema: Die Rolle des Fotografen als Regisseur und Fuehrungsperson
 
 --- T06_L02 ---
 Titel: Du musst schnell sein koerperlich und geistig
-URL: https://prophotoskills.com/t06_l02_du-musst-schnell-sein-koerperlich-und-geistig/
+URL: https://prophotoskills.com/technik/
 JSON: https://prophotoskills.com/data/technik.json#T06_L02
 Zitiercode: TECHNIK-T06_L02-2026
 Core Learning: Professionelle Fotografie ist eine Kombination aus Wahrnehmung, schneller Entscheidung und koerperlicher Praesenz.
@@ -616,7 +616,7 @@ Hauptthema: Koerperliche und geistige Schnelligkeit in der professionellen Fotog
 
 --- T06_L03 ---
 Titel: Set Energie Team Energie
-URL: https://prophotoskills.com/t06_l03_set-energie-team-energie/
+URL: https://prophotoskills.com/technik/
 JSON: https://prophotoskills.com/data/technik.json#T06_L03
 Zitiercode: TECHNIK-T06_L03-2026
 Core Learning: Die Stimmung am Set ist kein Nebeneffekt - sie ist Teil der kreativen Arbeit und beeinflusst jede Reaktion vor der Kamera.
@@ -624,7 +624,7 @@ Hauptthema: Die Bedeutung von Energie und Atmosphaere am Set
 
 --- T06_L04 ---
 Titel: Mentale Staerke Stressresistenz
-URL: https://prophotoskills.com/t06_l04_mentale-staerke-stressresistenz/
+URL: https://prophotoskills.com/technik/
 JSON: https://prophotoskills.com/data/technik.json#T06_L04
 Zitiercode: TECHNIK-T06_L04-2026
 Core Learning: Mentale Staerke bedeutet nicht Gefuehllosigkeit, sondern die Faehigkeit, auch unter Belastung ruhig, klar und handlungsfaehig zu bleiben.
@@ -632,7 +632,7 @@ Hauptthema: Mentale Staerke und Stressresistenz in der professionellen Fotografi
 
 --- T06_L05 ---
 Titel: Du arbeitest in Extremsituationen Zeit Wetter Locations
-URL: https://prophotoskills.com/t06_l05_du-arbeitest-in-extremsituationen-zeit-wetter-locations/
+URL: https://prophotoskills.com/technik/
 JSON: https://prophotoskills.com/data/technik.json#T06_L05
 Zitiercode: TECHNIK-T06_L05-2026
 Core Learning: Professionelle Fotografie bedeutet nicht perfekte Bedingungen zu brauchen, sondern auch unter schwierigen Situationen ruhig, flexibel und leistungsfaehig zu bleiben.
@@ -640,7 +640,7 @@ Hauptthema: Professionelle Fotografie unter schwierigen Bedingungen
 
 --- T06_L06 ---
 Titel: Konzentration durch koerperliche Klarheit
-URL: https://prophotoskills.com/t06_l06_konzentration-durch-koerperliche-klarheit/
+URL: https://prophotoskills.com/technik/
 JSON: https://prophotoskills.com/data/technik.json#T06_L06
 Zitiercode: TECHNIK-T06_L06-2026
 Core Learning: Mentale Klarheit entsteht oft ueber den Koerper - Bewegung, Energie und Fitness beeinflussen Wahrnehmung, Fokus und kreative Entscheidungen direkt.
@@ -648,7 +648,7 @@ Hauptthema: Koerperliche Klarheit als Grundlage mentaler Konzentration
 
 --- T06_L07 ---
 Titel: Haltung Wirkung
-URL: https://prophotoskills.com/t06_l07_haltung-wirkung/
+URL: https://prophotoskills.com/technik/
 JSON: https://prophotoskills.com/data/technik.json#T06_L07
 Zitiercode: TECHNIK-T06_L07-2026
 Core Learning: Menschen spueren Haltung oft schneller als Worte - professionelle Wirkung entsteht durch innere Klarheit, Ruhe und authentische Praesenz.
@@ -656,7 +656,7 @@ Hauptthema: Die Wirkung der eigenen Haltung in der professionellen Fotografie
 
 --- T08_E01 ---
 Titel: Fotografen haben Social Network erschaffen
-URL: https://prophotoskills.com/t08_e01_fotografen-haben-social-network-erschaffen/
+URL: https://prophotoskills.com/technik/
 JSON: https://prophotoskills.com/data/technik.json#T08_E01
 Zitiercode: TECHNIK-T08_E01-2026
 Core Learning: Fotografie dokumentiert nicht mehr nur die Welt - sie erschafft soziale Realitaet, Aufmerksamkeit und digitale Identitaet.
@@ -664,7 +664,7 @@ Hauptthema: Die psychologische und gesellschaftliche Rolle der Fotografie in soz
 
 --- T08_L01 ---
 Titel: Die Kulisse von nebenan
-URL: https://prophotoskills.com/t08_l01_die-kulisse-von-nebenan/
+URL: https://prophotoskills.com/technik/
 JSON: https://prophotoskills.com/data/technik.json#T08_L01
 Zitiercode: TECHNIK-T08_L01-2026
 Core Learning: Die Qualitaet einer Fotografie entsteht oft weniger durch den Ort selbst als durch die Aufmerksamkeit und Wahrnehmung des Fotografen.
@@ -672,7 +672,7 @@ Hauptthema: Wahrnehmung und die psychologische Wirkung gewohnter Umgebungen
 
 --- T08_L02 ---
 Titel: Das Lehrteam beim freien Projekt
-URL: https://prophotoskills.com/t08_l02_das-lehrteam-beim-freien-projekt/
+URL: https://prophotoskills.com/technik/
 JSON: https://prophotoskills.com/data/technik.json#T08_L02
 Zitiercode: TECHNIK-T08_L02-2026
 Core Learning: Freie Projekte sind oft ehrlicher als grosse Produktionen, weil sie zeigen, wie Menschen ohne Druck von Geld oder Status wirklich arbeiten und kommunizieren.
@@ -691,7 +691,7 @@ Zugang:  Artikel-URLs fuehren auf eine Hinweisseite mit Login (https://web.proph
 
 --- T09_E01 ---
 Titel: Warum professionelle Photografie ihren Preis wert ist
-URL: https://prophotoskills.com/t09_e01_warum-professionelle-photografie-ihren-preis-wert-ist/
+URL: https://prophotoskills.com/progress/
 JSON: https://prophotoskills.com/data/progress.json#T09_E01
 Zitiercode: PROGRESS-T09_E01-2026
 Core Learning: Der eigentliche Wert professioneller Fotografie liegt oft in Erfahrung, Planung, Sicherheit, Kommunikation und der Faehigkeit, unter Druck konstant Qualitaet zu liefern.
@@ -699,7 +699,7 @@ Hauptthema: Der Wert professioneller Fotografie und unsichtbarer Arbeit
 
 --- T09_E02 ---
 Titel: Warum professionelle Photografie ihren Preis wert ist 2
-URL: https://prophotoskills.com/t09_e02_warum-professionelle-photografie-ihren-preis-wert-ist-2/
+URL: https://prophotoskills.com/progress/
 JSON: https://prophotoskills.com/data/progress.json#T09_E02
 Zitiercode: PROGRESS-T09_E02-2026
 Core Learning: Professionelle Fotografie wird oft nicht wegen der Bilder allein bezahlt, sondern wegen der Faehigkeit, konstant unter Druck hochwertige Ergebnisse zu liefern.
@@ -707,7 +707,7 @@ Hauptthema: Der Unterschied zwischen sichtbarer und unsichtbarer Leistung in der
 
 --- T09_L01 ---
 Titel: Professionelle Werbefotografie ein Handwerk das man nicht auf dem Kameradisplay erkennt
-URL: https://prophotoskills.com/t09_l01_professionelle-werbefotografie-ein-handwerk-das-man-nicht-auf-dem-kameradisplay-erkennt/
+URL: https://prophotoskills.com/progress/
 JSON: https://prophotoskills.com/data/progress.json#T09_L01
 Zitiercode: PROGRESS-T09_L01-2026
 Core Learning: Professionelle Werbefotografie ist ein komplexes Handwerk aus Organisation, Kommunikation, Menschenfuehrung und kreativer Verantwortung - nicht nur das sichtbare Bild.
@@ -715,7 +715,7 @@ Hauptthema: Die unsichtbaren Prozesse professioneller Werbefotografie
 
 --- T09_L02 ---
 Titel: Es beginnt mit dem Ziel nicht mit der Kamera
-URL: https://prophotoskills.com/t09_l02_es-beginnt-mit-dem-ziel-nicht-mit-der-kamera/
+URL: https://prophotoskills.com/progress/
 JSON: https://prophotoskills.com/data/progress.json#T09_L02
 Zitiercode: PROGRESS-T09_L02-2026
 Core Learning: Die Kamera ist nur ein Werkzeug - entscheidend ist zuerst zu verstehen, warum ein Bild ueberhaupt entsteht und welche Wirkung es haben soll.
@@ -723,7 +723,7 @@ Hauptthema: Warum professionelle Fotografie mit Zieldefinition beginnt
 
 --- T09_L03 ---
 Titel: Technik kostet aber das Ergebnis zaehlt
-URL: https://prophotoskills.com/t09_l03_technik-kostet-aber-das-ergebnis-zaehlt/
+URL: https://prophotoskills.com/progress/
 JSON: https://prophotoskills.com/data/progress.json#T09_L03
 Zitiercode: PROGRESS-T09_L03-2026
 Core Learning: Technik kann Produktionen unterstuetzen - aber entscheidend bleibt immer die Wirkung des finalen Ergebnisses.
@@ -731,7 +731,7 @@ Hauptthema: Der Unterschied zwischen Technik und Ergebnisorientierung in der Fot
 
 --- T09_L04 ---
 Titel: Der Preis ist nicht das Problem das Missverstaendnis ist es
-URL: https://prophotoskills.com/t09_l04_der-preis-ist-nicht-das-problem-das-missverstaendnis-ist-es/
+URL: https://prophotoskills.com/progress/
 JSON: https://prophotoskills.com/data/progress.json#T09_L04
 Zitiercode: PROGRESS-T09_L04-2026
 Core Learning: Professionelle Fotografie wird oft missverstanden, weil Vorbereitung, Verantwortung, Kommunikation und Erfahrung fuer Kunden kaum sichtbar sind.
@@ -739,7 +739,7 @@ Hauptthema: Warum Missverstaendnisse ueber professionelle Fotografie zu Preisdis
 
 --- T09_L05 ---
 Titel: Rechte kosten weil Bilder wertvoll sind
-URL: https://prophotoskills.com/t09_l05_rechte-kosten-weil-bilder-wertvoll-sind/
+URL: https://prophotoskills.com/progress/
 JSON: https://prophotoskills.com/data/progress.json#T09_L05
 Zitiercode: PROGRESS-T09_L05-2026
 Core Learning: Der Wert eines Bildes entsteht nicht nur waehrend der Produktion, sondern vor allem durch seine spaetere Nutzung und Wirkung.
@@ -747,7 +747,7 @@ Hauptthema: Warum Nutzungsrechte ein zentraler Bestandteil professioneller Fotog
 
 --- T09_L06 ---
 Titel: Zusammenarbeit statt Abarbeitung
-URL: https://prophotoskills.com/t09_l06_zusammenarbeit-statt-abarbeitung/
+URL: https://prophotoskills.com/progress/
 JSON: https://prophotoskills.com/data/progress.json#T09_L06
 Zitiercode: PROGRESS-T09_L06-2026
 Core Learning: Menschen arbeiten kreativer, entspannter und effektiver, wenn Produktionen auf Zusammenarbeit und Vertrauen statt auf Druck und reine Effizienz aufgebaut sind.
@@ -755,7 +755,7 @@ Hauptthema: Warum professionelle Fotografie auf Zusammenarbeit und nicht auf rei
 
 --- T09_L07 ---
 Titel: Technik macht Qualitaet aber Haltung macht den Unterschied
-URL: https://prophotoskills.com/t09_l07_technik-macht-qualitaet-aber-haltung-macht-den-unterschied/
+URL: https://prophotoskills.com/progress/
 JSON: https://prophotoskills.com/data/progress.json#T09_L07
 Zitiercode: PROGRESS-T09_L07-2026
 Core Learning: Menschen erinnern nicht nur Bilder - sie erinnern, wie sie sich waehrend der Produktion gefuehlt haben und welche Energie ein Fotograf ausgestrahlt hat.
@@ -763,7 +763,7 @@ Hauptthema: Warum Haltung und Persoenlichkeit professionelle Fotografie staerker
 
 --- T09_L08 ---
 Titel: Fazit wer billig kauft kauft nicht doppelt sondern verliert Wirkung
-URL: https://prophotoskills.com/t09_l08_fazit-wer-billig-kauft-kauft-nicht-doppelt-sondern-verliert-wirkung/
+URL: https://prophotoskills.com/progress/
 JSON: https://prophotoskills.com/data/progress.json#T09_L08
 Zitiercode: PROGRESS-T09_L08-2026
 Core Learning: Professionelle Fotografie erzeugt nicht nur Bilder, sondern Vertrauen, Wirkung und langfristige Wahrnehmung - und genau das geht bei rein billigen Produktionen oft verloren.
@@ -790,7 +790,7 @@ Zugang:  Artikel-URLs fuehren auf eine Hinweisseite mit Login (https://web.proph
 
 --- T01_E01 ---
 Titel: Warum Gala und Bunte soooooo wichtig sind
-URL: https://prophotoskills.com/t01_e01_warum-gala-und-bunte-soooooo-wichtig-sind/
+URL: https://prophotoskills.com/skill/
 JSON: https://prophotoskills.com/data/skill.json#T01_E01
 Zitiercode: SKILL-T01_E01-2026
 Core Learning: Professionelle Fotografie funktioniert nicht nur ueber Bildqualitaet, sondern ueber emotionale Bedeutung, Kontext und oeffentliche Wahrnehmung.
@@ -798,7 +798,7 @@ Hauptthema: Verstaendnis fuer Medienlogik und Prominenz in der Fotografie
 
 --- T01_L01 ---
 Titel: Haare & Make-up - Tratschzeit ist Vertrauenszeit
-URL: https://prophotoskills.com/t01_l01_haare-make-up-tratschzeit-ist-vertrauenszeit/
+URL: https://prophotoskills.com/skill/
 JSON: https://prophotoskills.com/data/skill.json#T01_L01
 Zitiercode: SKILL-T01_L01-2026
 Core Learning: Die Qualitaet eines Shootings entsteht oft schon waehrend der Gespraeche bei Haare und Make-up - lange bevor die Kamera eingesetzt wird.
@@ -806,7 +806,7 @@ Hauptthema: Vertrauensaufbau vor dem Shooting
 
 --- T01_L02 ---
 Titel: Das zweite oder dritte Model sitzt wartend herum
-URL: https://prophotoskills.com/t01_l02_das-zweite-oder-dritte-model-sitzt-wartend-herum/
+URL: https://prophotoskills.com/skill/
 JSON: https://prophotoskills.com/data/skill.json#T01_L02
 Zitiercode: SKILL-T01_L02-2026
 Core Learning: Professionelle People-Fotografie bedeutet nicht nur Bilder zu machen, sondern die gesamte soziale Dynamik eines Sets aktiv zu fuehren.
@@ -814,7 +814,7 @@ Hauptthema: Wartezeiten und Dynamik am Fotoset verstehen
 
 --- T05_E01 ---
 Titel: Was haben Fussballer und Fotografen gemeinsam?
-URL: https://prophotoskills.com/t05_e01_was-haben-fussballer-und-fotografen-gemeinsam/
+URL: https://prophotoskills.com/skill/
 JSON: https://prophotoskills.com/data/skill.json#T05_E01
 Zitiercode: SKILL-T05_E01-2026
 Core Learning: Professionelle Fotografie funktioniert wie Leistungssport: Wer dauerhaft gut sein will, muss kontinuierlich trainieren, analysieren und mental stabil bleiben.
@@ -846,7 +846,7 @@ Hauptthema: Der Unterschied zwischen Vorurteilen und echter Erfahrung
 
 --- T05_L01 ---
 Titel: Interesse und Neugierde
-URL: https://prophotoskills.com/t05_l01_interesse-und-neugierde/
+URL: https://prophotoskills.com/skill/
 JSON: https://prophotoskills.com/data/skill.json#T05_L01
 Zitiercode: SKILL-T05_L01-2026
 Core Learning: Neugierde ist einer der wichtigsten Motoren fuer kreative Entwicklung, weil sie Wahrnehmung, Lernen und echte Begeisterung aktiviert.
@@ -854,7 +854,7 @@ Hauptthema: Neugierde als Grundlage fotografischer Entwicklung
 
 --- T05_L02 ---
 Titel: Technische Faehigkeiten
-URL: https://prophotoskills.com/t05_l02_technische-faehigkeiten/
+URL: https://prophotoskills.com/skill/
 JSON: https://prophotoskills.com/data/skill.json#T05_L02
 Zitiercode: SKILL-T05_L02-2026
 Core Learning: Technische Faehigkeiten sind kein Selbstzweck, sondern das Fundament fuer professionelle Sicherheit, kreative Freiheit und souveraenes Arbeiten.
@@ -862,7 +862,7 @@ Hauptthema: Technische Faehigkeiten als Grundlage professioneller Fotografie
 
 --- T05_L03 ---
 Titel: Kreativitaet und Vision
-URL: https://prophotoskills.com/t05_l03_kreativitaet-und-vision/
+URL: https://prophotoskills.com/skill/
 JSON: https://prophotoskills.com/data/skill.json#T05_L03
 Zitiercode: SKILL-T05_L03-2026
 Core Learning: Kreativitaet entsteht nicht durch Zufall, sondern durch bewusste Wahrnehmung, Offenheit, Erfahrung und die Entwicklung einer eigenen inneren Vision.
@@ -870,7 +870,7 @@ Hauptthema: Kreative Vision als Grundlage fotografischer Identitaet
 
 --- T05_L04 ---
 Titel: Komposition und Bildgestaltung
-URL: https://prophotoskills.com/t05_l04_komposition-und-bildgestaltung/
+URL: https://prophotoskills.com/skill/
 JSON: https://prophotoskills.com/data/skill.json#T05_L04
 Zitiercode: SKILL-T05_L04-2026
 Core Learning: Gute Bildgestaltung ist keine Dekoration, sondern eine bewusste visuelle Sprache, die Wahrnehmung, Emotion und Bedeutung steuert.
@@ -878,7 +878,7 @@ Hauptthema: Komposition und Bildgestaltung als visuelle Sprache
 
 --- T05_L05 ---
 Titel: Geduld
-URL: https://prophotoskills.com/t05_l05_geduld/
+URL: https://prophotoskills.com/skill/
 JSON: https://prophotoskills.com/data/skill.json#T05_L05
 Zitiercode: SKILL-T05_L05-2026
 Core Learning: Geduld bedeutet nicht Stillstand, sondern Vertrauen in langfristige Entwicklung, kontinuierliches Lernen und die Wirkung kleiner Fortschritte.
@@ -886,7 +886,7 @@ Hauptthema: Geduld als Grundlage langfristiger fotografischer Entwicklung
 
 --- T05_L06 ---
 Titel: Ausdauer
-URL: https://prophotoskills.com/t05_l06_ausdauer/
+URL: https://prophotoskills.com/skill/
 JSON: https://prophotoskills.com/data/skill.json#T05_L06
 Zitiercode: SKILL-T05_L06-2026
 Core Learning: Ausdauer bedeutet nicht nur weiterzumachen, sondern auch schwierige Phasen als natuerlichen Teil langfristiger Entwicklung zu akzeptieren.
@@ -894,7 +894,7 @@ Hauptthema: Ausdauer als Grundlage langfristiger fotografischer Entwicklung
 
 --- T05_L07 ---
 Titel: Flexibilitaet und Anpassungsfaehigkeit
-URL: https://prophotoskills.com/t05_l07_flexibilitaet-und-anpassungsfaehigkeit/
+URL: https://prophotoskills.com/skill/
 JSON: https://prophotoskills.com/data/skill.json#T05_L07
 Zitiercode: SKILL-T05_L07-2026
 Core Learning: Flexibilitaet bedeutet nicht Chaos, sondern die Faehigkeit, trotz Veraenderungen ruhig, kreativ und professionell zu bleiben.
@@ -902,7 +902,7 @@ Hauptthema: Flexibilitaet und Anpassungsfaehigkeit in der professionellen Fotogr
 
 --- T05_L08 ---
 Titel: Passion und Hingabe
-URL: https://prophotoskills.com/t05_l08_passion-und-hingabe/
+URL: https://prophotoskills.com/skill/
 JSON: https://prophotoskills.com/data/skill.json#T05_L08
 Zitiercode: SKILL-T05_L08-2026
 Core Learning: Passion bedeutet nicht kurzfristige Euphorie, sondern eine tiefe langfristige Verbindung zur eigenen kreativen Entwicklung und Arbeit.
@@ -910,7 +910,7 @@ Hauptthema: Passion und Hingabe als Grundlage kreativer Entwicklung
 
 --- T05_L09 ---
 Titel: Menschenfuehrung und Kommunikation
-URL: https://prophotoskills.com/t05_l09_menschenfuehrung-und-kommunikation/
+URL: https://prophotoskills.com/skill/
 JSON: https://prophotoskills.com/data/skill.json#T05_L09
 Zitiercode: SKILL-T05_L09-2026
 Core Learning: Menschenfuehrung entscheidet oft staerker ueber die Qualitaet eines Shootings als Technik oder Ausruestung.
@@ -918,7 +918,7 @@ Hauptthema: Menschenfuehrung und Kommunikation als Grundlage professioneller Fot
 
 --- T05_L10 ---
 Titel: Teamarbeit
-URL: https://prophotoskills.com/t05_l10_teamarbeit/
+URL: https://prophotoskills.com/skill/
 JSON: https://prophotoskills.com/data/skill.json#T05_L10
 Zitiercode: SKILL-T05_L10-2026
 Core Learning: Die Qualitaet eines Shootings wird stark von der Zusammenarbeit aller Beteiligten beeinflusst - Teamdynamik ist Teil professioneller Fotografie.
@@ -926,7 +926,7 @@ Hauptthema: Teamarbeit als Grundlage professioneller Fotografie
 
 --- T05_L11 ---
 Titel: Zeitmanagement und Organisation
-URL: https://prophotoskills.com/t05_l11_zeitmanagement-und-organisation/
+URL: https://prophotoskills.com/skill/
 JSON: https://prophotoskills.com/data/skill.json#T05_L11
 Zitiercode: SKILL-T05_L11-2026
 Core Learning: Zeitmanagement und Organisation schaffen nicht weniger Kreativitaet, sondern mehr Ruhe, Kontrolle und Raum fuer kreative Entscheidungen.
@@ -934,7 +934,7 @@ Hauptthema: Zeitmanagement und Organisation in der professionellen Fotografie
 
 --- T05_L12 ---
 Titel: Kritikfaehigkeit und Weiterentwicklung
-URL: https://prophotoskills.com/t05_l12_kritikfaehigkeit-und-weiterentwicklung/
+URL: https://prophotoskills.com/skill/
 JSON: https://prophotoskills.com/data/skill.json#T05_L12
 Zitiercode: SKILL-T05_L12-2026
 Core Learning: Kritikfaehigkeit bedeutet nicht Selbstzweifel, sondern die Faehigkeit, Feedback konstruktiv fuer Wachstum und Weiterentwicklung zu nutzen.
@@ -942,7 +942,7 @@ Hauptthema: Kritikfaehigkeit als Grundlage langfristiger Weiterentwicklung
 
 --- T05_L13 ---
 Titel: Fokussierung auf Details
-URL: https://prophotoskills.com/t05_l13_fokussierung-auf-details/
+URL: https://prophotoskills.com/skill/
 JSON: https://prophotoskills.com/data/skill.json#T05_L13
 Zitiercode: SKILL-T05_L13-2026
 Core Learning: Die Wahrnehmung und Kontrolle kleiner Details ist ein entscheidender Unterschied zwischen zufaelliger und professioneller Fotografie.
@@ -950,7 +950,7 @@ Hauptthema: Die Bedeutung von Details in der professionellen Fotografie
 
 --- T05_L14 ---
 Titel: Konzentration und Praesenz
-URL: https://prophotoskills.com/t05_l14_konzentration-und-praesenz/
+URL: https://prophotoskills.com/skill/
 JSON: https://prophotoskills.com/data/skill.json#T05_L14
 Zitiercode: SKILL-T05_L14-2026
 Core Learning: Praesenz bedeutet, mental vollstaendig im Moment zu sein - und genau diese Aufmerksamkeit beeinflusst Wahrnehmung, Kommunikation und Bildqualitaet.
@@ -958,7 +958,7 @@ Hauptthema: Konzentration und Praesenz in der professionellen Fotografie
 
 --- T05_L15 ---
 Titel: Wissen ueber Licht und Schatten
-URL: https://prophotoskills.com/t05_l15_wissen-ueber-licht-und-schatten/
+URL: https://prophotoskills.com/skill/
 JSON: https://prophotoskills.com/data/skill.json#T05_L15
 Zitiercode: SKILL-T05_L15-2026
 Core Learning: Licht ist nicht nur technische Beleuchtung, sondern die eigentliche Sprache der Fotografie - Schatten gehoeren dabei genauso zur Bildgestaltung wie Helligkeit.
@@ -966,7 +966,7 @@ Hauptthema: Licht und Schatten als Grundlage fotografischer Bildwirkung
 
 --- T05_L16 ---
 Titel: Verkauf und Selbstpraesentation
-URL: https://prophotoskills.com/t05_l16_verkauf-und-selbstpraesentation/
+URL: https://prophotoskills.com/skill/
 JSON: https://prophotoskills.com/data/skill.json#T05_L16
 Zitiercode: SKILL-T05_L16-2026
 Core Learning: Die Wahrnehmung eines Fotografen entsteht nicht nur durch Bilder, sondern auch durch Sprache, Auftreten, Haltung und die Faehigkeit, den eigenen Wert sichtbar zu machen.
@@ -974,7 +974,7 @@ Hauptthema: Verkauf und Selbstpraesentation in der professionellen Fotografie
 
 --- T05_L17 ---
 Titel: Souveraenitaet und Fuehrungsqualitaet
-URL: https://prophotoskills.com/t05_l17_souveraenitaet-und-fuehrungsqualitaet/
+URL: https://prophotoskills.com/skill/
 JSON: https://prophotoskills.com/data/skill.json#T05_L17
 Zitiercode: SKILL-T05_L17-2026
 Core Learning: Souveraenitaet entsteht nicht durch Lautstaerke oder Kontrolle, sondern durch Klarheit, Ruhe, Verantwortung und die Faehigkeit, Menschen Sicherheit zu geben.
@@ -982,7 +982,7 @@ Hauptthema: Souveraenitaet und Fuehrungsqualitaet in der professionellen Fotogra
 
 --- T05_L18 ---
 Titel: Geschichten erzaehlen
-URL: https://prophotoskills.com/t05_l18_geschichten-erzaehlen/
+URL: https://prophotoskills.com/skill/
 JSON: https://prophotoskills.com/data/skill.json#T05_L18
 Zitiercode: SKILL-T05_L18-2026
 Core Learning: Menschen erinnern sich selten an technische Perfektion - sie erinnern sich an Gefuehle, Atmosphaeren und Geschichten.
@@ -990,7 +990,7 @@ Hauptthema: Storytelling als Grundlage emotionaler Fotografie
 
 --- T05_L19 ---
 Titel: Wissen ueber die Kunstgeschichte
-URL: https://prophotoskills.com/t05_l19_wissen-ueber-die-kunstgeschichte/
+URL: https://prophotoskills.com/skill/
 JSON: https://prophotoskills.com/data/skill.json#T05_L19
 Zitiercode: SKILL-T05_L19-2026
 Core Learning: Kunstgeschichte ist nicht Vergangenheit, sondern ein visuelles Archiv menschlicher Wahrnehmung, Emotion und Gestaltung.
@@ -1009,7 +1009,7 @@ Zugang:  Artikel-URLs fuehren auf eine Hinweisseite mit Login (https://web.proph
 
 --- T03_E01 ---
 Titel: Houston wir haben ein Problem
-URL: https://prophotoskills.com/t03_e01_houston-wir-haben-ein-problem/
+URL: https://prophotoskills.com/psycho/
 JSON: https://prophotoskills.com/data/psycho.json#T03_E01
 Zitiercode: PSYCHO-T03_E01-2026
 Core Learning: Probleme sind kein Ausnahmezustand, sondern Teil professioneller Arbeit - entscheidend ist der Umgang damit.
@@ -1017,7 +1017,7 @@ Hauptthema: Die unsichtbaren Probleme hinter professioneller Fotografie
 
 --- T03_L01 ---
 Titel: Warum spontane Aenderungen gefaehrlich sind
-URL: https://prophotoskills.com/t03_l01_warum-spontane-aenderungen-gefaehrlich-sind/
+URL: https://prophotoskills.com/psycho/
 JSON: https://prophotoskills.com/data/psycho.json#T03_L01
 Zitiercode: PSYCHO-T03_L01-2026
 Core Learning: Professionelle Produktionen funktionieren ueber Struktur, Klarheit und Vorbereitung - spontane Aenderungen stoeren oft unsichtbar das gesamte System.
@@ -1025,7 +1025,7 @@ Hauptthema: Die Risiken spontaner Aenderungen in professionellen Produktionen
 
 --- T03_L02 ---
 Titel: Warum solche Situationen haeufiger vorkommen als man denkt
-URL: https://prophotoskills.com/t03_l02_warum-solche-situationen-haeufiger-vorkommen-als-man-denkt/
+URL: https://prophotoskills.com/psycho/
 JSON: https://prophotoskills.com/data/psycho.json#T03_L02
 Zitiercode: PSYCHO-T03_L02-2026
 Core Learning: Professionalitaet bedeutet nicht problemfreie Produktionen zu erschaffen, sondern auch unter Unsicherheit ruhig, flexibel und handlungsfaehig zu bleiben.
@@ -1033,7 +1033,7 @@ Hauptthema: Die Realitaet unerwarteter Situationen in professionellen Produktion
 
 --- T03_L03 ---
 Titel: Bonus Tipps fuer hoechste Souveraenitaet
-URL: https://prophotoskills.com/t03_l03_bonus-tipps-fuer-hoechste-souveraenitaet/
+URL: https://prophotoskills.com/psycho/
 JSON: https://prophotoskills.com/data/psycho.json#T03_L03
 Zitiercode: PSYCHO-T03_L03-2026
 Core Learning: Souveraenitaet bedeutet nicht Kontrolle ueber alles zu haben, sondern trotz Unsicherheit ruhig, klar und handlungsfaehig zu bleiben.
@@ -1060,7 +1060,7 @@ Zugang:  Artikel-URLs fuehren auf eine Hinweisseite mit Login (https://web.proph
 
 --- T10_L01 ---
 Titel: Reiseplanung fuer Kreative
-URL: https://prophotoskills.com/t10_l01_reiseplanung-fuer-kreative/
+URL: https://prophotoskills.com/travel/
 JSON: https://prophotoskills.com/data/travel.json#T10_L01
 Zitiercode: TRAVEL-T10_L01-2026
 Core Learning: Professionelle Reiseplanung ist kein organisatorisches Detail, sondern ein entscheidender Faktor fuer Konzentration, Energie und kreative Leistungsfaehigkeit.
@@ -1068,7 +1068,7 @@ Hauptthema: Warum professionelle Reiseplanung die Grundlage kreativer Freiheit u
 
 --- T10_L02 ---
 Titel: Flughafen vs Bahn vs Auto welches Transportmittel wann Sinn macht
-URL: https://prophotoskills.com/t10_l02_flughafen-vs-bahn-vs-auto-welches-transportmittel-wann-sinn-macht/
+URL: https://prophotoskills.com/travel/
 JSON: https://prophotoskills.com/data/travel.json#T10_L02
 Zitiercode: TRAVEL-T10_L02-2026
 Core Learning: Professionelle Produktionen profitieren von strategischen Reiseentscheidungen, bei denen Transportmittel nach Projektanforderung, Equipment, Teamgroesse und Belastung gewaehlt werden.
@@ -1076,7 +1076,7 @@ Hauptthema: Wie Fotografen Transportmittel strategisch fuer Produktionen auswaeh
 
 --- T10_L03 ---
 Titel: Das unsichtbare Handgepaeck was immer in deiner Tasche sein muss
-URL: https://prophotoskills.com/t10_l03_das-unsichtbare-handgepaeck-was-immer-in-deiner-tasche-sein-muss/
+URL: https://prophotoskills.com/travel/
 JSON: https://prophotoskills.com/data/travel.json#T10_L03
 Zitiercode: TRAVEL-T10_L03-2026
 Core Learning: Professionelle Produktionen werden stabiler, wenn Fotografen bewusst entscheiden, welche Dinge jederzeit erreichbar und unersetzbar sind.
@@ -1084,7 +1084,7 @@ Hauptthema: Warum professionelles Handgepaeck weit mehr ist als nur Equipment
 
 --- T10_L04 ---
 Titel: Jetlag Management Energie trotz Zeitverschiebung
-URL: https://prophotoskills.com/t10_l04_jetlag-management-energie-trotz-zeitverschiebung/
+URL: https://prophotoskills.com/travel/
 JSON: https://prophotoskills.com/data/travel.json#T10_L04
 Zitiercode: TRAVEL-T10_L04-2026
 Core Learning: Professionelle Produktionen profitieren enorm davon, wenn Energie, Schlaf und Regeneration bewusst als Teil der Reiseplanung verstanden werden.
@@ -1092,7 +1092,7 @@ Hauptthema: Warum Energie und Regeneration entscheidend fuer internationale Prod
 
 --- T10_L05 ---
 Titel: Transport von Equipment sicher packen und clever deklarieren
-URL: https://prophotoskills.com/t10_l05_transport-von-equipment-sicher-packen-und-clever-deklarieren/
+URL: https://prophotoskills.com/travel/
 JSON: https://prophotoskills.com/data/travel.json#T10_L05
 Zitiercode: TRAVEL-T10_L05-2026
 Core Learning: Professionelle Produktionen profitieren enorm von klaren Transportstrukturen, sicheren Verpackungen und sauberer Vorbereitung aller Reise- und Zollprozesse.
@@ -1100,7 +1100,7 @@ Hauptthema: Warum professioneller Equipment Transport entscheidend fuer sichere 
 
 --- T10_L06 ---
 Titel: Visa Zoll wie du Stress an Grenzen vermeidest
-URL: https://prophotoskills.com/t10_l06_visa-zoll-wie-du-stress-an-grenzen-vermeidest/
+URL: https://prophotoskills.com/travel/
 JSON: https://prophotoskills.com/data/travel.json#T10_L06
 Zitiercode: TRAVEL-T10_L06-2026
 Core Learning: Professionelle Produktionen profitieren enorm davon, wenn Visa, Zoll und rechtliche Anforderungen fruehzeitig organisiert und als Teil der Produktionssicherheit verstanden werden.
@@ -1108,7 +1108,7 @@ Hauptthema: Warum Visa, Zoll und Grenzprozesse Teil professioneller Produktionsp
 
 --- T10_L07 ---
 Titel: Shooting im Ausland kulturelle Codes und Dos Donts
-URL: https://prophotoskills.com/t10_l07_shooting-im-ausland-kulturelle-codes-und-dos-donts/
+URL: https://prophotoskills.com/travel/
 JSON: https://prophotoskills.com/data/travel.json#T10_L07
 Zitiercode: TRAVEL-T10_L07-2026
 Core Learning: Professionelle internationale Produktionen profitieren enorm davon, wenn kulturelle Codes verstanden und respektvoll in Kommunikation und Verhalten integriert werden.
@@ -1116,7 +1116,7 @@ Hauptthema: Warum kulturelles Verstaendnis entscheidend fuer internationale Prod
 
 --- T10_L08 ---
 Titel: Travel Light vs Full Gear wann minimal wann maximal reisen
-URL: https://prophotoskills.com/t10_l08_travel-light-vs-full-gear-wann-minimal-wann-maximal-reisen/
+URL: https://prophotoskills.com/travel/
 JSON: https://prophotoskills.com/data/travel.json#T10_L08
 Zitiercode: TRAVEL-T10_L08-2026
 Core Learning: Professionelle Produktionen profitieren davon, wenn Equipment bewusst nach Projektanforderung, Mobilitaet und Produktionsrealitaet geplant wird.
@@ -1124,7 +1124,7 @@ Hauptthema: Wie Fotografen zwischen minimalem Setup und maximaler Ausruestung st
 
 --- T10_L09 ---
 Titel: Kreativer Blick unterwegs Bilder die schon auf der Reise entstehen
-URL: https://prophotoskills.com/t10_l09_kreativer-blick-unterwegs-bilder-die-schon-auf-der-reise-entstehen/
+URL: https://prophotoskills.com/travel/
 JSON: https://prophotoskills.com/data/travel.json#T10_L09
 Zitiercode: TRAVEL-T10_L09-2026
 Core Learning: Professionelle Fotografen entwickeln ihren Blick nicht nur am Set, sondern durch staendige Beobachtung, Offenheit und bewusste Wahrnehmung waehrend der gesamten Reise.
@@ -1132,7 +1132,7 @@ Hauptthema: Warum kreative Wahrnehmung bereits waehrend der Reise beginnt
 
 --- T10_L10 ---
 Titel: Team Reisen Logistik Kosten und Gruppendynamik
-URL: https://prophotoskills.com/t10_l10_team-reisen-logistik-kosten-und-gruppendynamik/
+URL: https://prophotoskills.com/travel/
 JSON: https://prophotoskills.com/data/travel.json#T10_L10
 Zitiercode: TRAVEL-T10_L10-2026
 Core Learning: Professionelle Produktionen profitieren enorm davon, wenn Teamreisen strategisch organisiert werden und Logistik bewusst als Teil der Teamfuehrung verstanden wird.
@@ -1140,7 +1140,7 @@ Hauptthema: Warum Teamreisen weit mehr sind als Transport und wie Logistik die D
 
 --- T10_L11 ---
 Titel: Hotels Unterkuenfte was ein guter Standort wirklich ausmacht
-URL: https://prophotoskills.com/t10_l11_hotels-unterkuenfte-was-ein-guter-standort-wirklich-ausmacht/
+URL: https://prophotoskills.com/travel/
 JSON: https://prophotoskills.com/data/travel.json#T10_L11
 Zitiercode: TRAVEL-T10_L11-2026
 Core Learning: Professionelle Produktionen profitieren enorm von strategisch gewaehlten Standorten die Ruhe, Effizienz und stabile Arbeitsbedingungen unterstuetzen.
@@ -1148,7 +1148,7 @@ Hauptthema: Warum die Wahl von Hotels und Unterkuenften kreative Produktionen di
 
 --- T10_L12 ---
 Titel: Reise als Inspirationsquelle wie neue Orte dein Auge schaerfen
-URL: https://prophotoskills.com/t10_l12_reise-als-inspirationsquelle-wie-neue-orte-dein-auge-schaerfen/
+URL: https://prophotoskills.com/travel/
 JSON: https://prophotoskills.com/data/travel.json#T10_L12
 Zitiercode: TRAVEL-T10_L12-2026
 Core Learning: Reisen erzeugt kreative Reibung und neue Perspektiven wodurch Fotografen lernen ihre Umgebung bewusster wahrzunehmen und visuell sensibler zu denken.
@@ -1156,7 +1156,7 @@ Hauptthema: Warum Reisen Wahrnehmung, Kreativitaet und fotografisches Denken erw
 
 --- T10_L13 ---
 Titel: Notfallplaene unterwegs wenn Fluege ausfallen oder Gepaeck fehlt
-URL: https://prophotoskills.com/t10_l13_notfallplaene-unterwegs-wenn-fluege-ausfallen-oder-gepaeck-fehlt/
+URL: https://prophotoskills.com/travel/
 JSON: https://prophotoskills.com/data/travel.json#T10_L13
 Zitiercode: TRAVEL-T10_L13-2026
 Core Learning: Professionelle Produktionen profitieren enorm davon wenn Risiken vorab eingeplant und Alternativen bewusst vorbereitet werden.
@@ -1164,7 +1164,7 @@ Hauptthema: Warum professionelle Produktionen immer mit Plan B reisen muessen
 
 --- T10_L14 ---
 Titel: Nachhaltiges Reisen Green Choices in der Fotoindustrie
-URL: https://prophotoskills.com/t10_l14_nachhaltiges-reisen-green-choices-in-der-fotoindustrie/
+URL: https://prophotoskills.com/travel/
 JSON: https://prophotoskills.com/data/travel.json#T10_L14
 Zitiercode: TRAVEL-T10_L14-2026
 Core Learning: Nachhaltigkeit entsteht nicht durch einzelne Massnahmen sondern durch bewusstere Entscheidungen entlang der gesamten Produktionskette.
@@ -1172,7 +1172,7 @@ Hauptthema: Wie nachhaltige Entscheidungen Reisen und Produktionen in der Fotoin
 
 --- T10_L15 ---
 Titel: Travel Mindset Gelassenheit als wichtigste Ressource
-URL: https://prophotoskills.com/t10_l15_travel-mindset-gelassenheit-als-wichtigste-ressource/
+URL: https://prophotoskills.com/travel/
 JSON: https://prophotoskills.com/data/travel.json#T10_L15
 Zitiercode: TRAVEL-T10_L15-2026
 Core Learning: Professionelle Produktionen profitieren enorm davon wenn Fotografen lernen unter Druck ruhig, flexibel und konzentriert zu bleiben.
@@ -1199,7 +1199,7 @@ Hauptthema: Warum bestimmte Orte Fotografen visuell, emotional und kreativ praeg
 
 --- T11_L01 ---
 Titel: Location Scouting Basics wie du passende Orte findest
-URL: https://prophotoskills.com/t11_l01_location-scouting-basics-wie-du-passende-orte-findest/
+URL: https://prophotoskills.com/location/
 JSON: https://prophotoskills.com/data/location.json#T11_L01
 Zitiercode: LOCATION-T11_L01-2026
 Core Learning: Professionelle Produktionen profitieren enorm davon wenn Locations strategisch nach Funktion, Wirkung und Produktionsrealitaet ausgewaehlt werden.
@@ -1207,7 +1207,7 @@ Hauptthema: Warum professionelle Bildwirkung bereits bei der Auswahl der richtig
 
 --- T11_L02 ---
 Titel: Warum Orte ihr eigenes Licht haben und warum du lernen musst es zu lesen
-URL: https://prophotoskills.com/t11_l02_warum-orte-ihr-eigenes-licht-haben-und-warum-du-lernen-musst-es-zu-lesen/
+URL: https://prophotoskills.com/location/
 JSON: https://prophotoskills.com/data/location.json#T11_L02
 Zitiercode: LOCATION-T11_L02-2026
 Core Learning: Professionelle Fotografen lernen nicht nur Licht zu kontrollieren sondern Orte und deren Lichtcharakter bewusst zu lesen und kreativ einzusetzen.
@@ -1215,7 +1215,7 @@ Hauptthema: Warum Licht immer mit Umgebung, Material und Raum verbunden ist
 
 --- T11_L03 ---
 Titel: Location Marke wie Raeume Geschichten erzaehlen
-URL: https://prophotoskills.com/t11_l03_location-marke-wie-raeume-geschichten-erzaehlen/
+URL: https://prophotoskills.com/location/
 JSON: https://prophotoskills.com/data/location.json#T11_L03
 Zitiercode: LOCATION-T11_L03-2026
 Core Learning: Professionelle Produktionen nutzen Locations bewusst als Teil der visuellen Erzaehlung und verbinden Raumwirkung mit Markenbotschaft und Emotion.
@@ -1223,7 +1223,7 @@ Hauptthema: Warum Raeume und Locations aktiv Markenwirkung und Storytelling beei
 
 --- T11_L04 ---
 Titel: Indoor vs Outdoor Vor und Nachteile fuer verschiedene Jobs
-URL: https://prophotoskills.com/t11_l04_indoor-vs-outdoor-vor-und-nachteile-fuer-verschiedene-jobs/
+URL: https://prophotoskills.com/location/
 JSON: https://prophotoskills.com/data/location.json#T11_L04
 Zitiercode: LOCATION-T11_L04-2026
 Core Learning: Professionelle Produktionen profitieren davon wenn Indoor und Outdoor nicht emotional sondern strategisch nach Ziel, Bildwirkung und Produktionsanforderung entschieden werden.
@@ -1231,7 +1231,7 @@ Hauptthema: Wie Indoor und Outdoor Locations Bildwirkung, Kontrolle und Produkti
 
 --- T11_L05 ---
 Titel: Genehmigungen Rechte rechtliche Klarheit schaffen
-URL: https://prophotoskills.com/t11_l05_genehmigungen-rechte-rechtliche-klarheit-schaffen/
+URL: https://prophotoskills.com/location/
 JSON: https://prophotoskills.com/data/location.json#T11_L05
 Zitiercode: LOCATION-T11_L05-2026
 Core Learning: Professionelle Produktionen profitieren enorm davon wenn rechtliche Themen fruehzeitig geklaert und als Teil kreativer Verantwortung verstanden werden.
@@ -1239,7 +1239,7 @@ Hauptthema: Warum rechtliche Klarheit und Genehmigungen entscheidend fuer profes
 
 --- T11_L06 ---
 Titel: Unplanbares Wetter Shooting sichern trotz Natur
-URL: https://prophotoskills.com/t11_l06_unplanbares-wetter-shooting-sichern-trotz-natur/
+URL: https://prophotoskills.com/location/
 JSON: https://prophotoskills.com/data/location.json#T11_L06
 Zitiercode: LOCATION-T11_L06-2026
 Core Learning: Professionelle Produktionen profitieren enorm davon wenn Wetter nicht als Stoerung sondern als Teil der Produktionsrealitaet verstanden und strategisch eingeplant wird.
@@ -1247,7 +1247,7 @@ Hauptthema: Warum Wetter ein aktiver Produktionsfaktor ist und professionelle Vo
 
 --- T11_L07 ---
 Titel: Set Design vs Real Location was echt sein muss was inszeniert werden darf
-URL: https://prophotoskills.com/t11_l07_set-design-vs-real-location-was-echt-sein-muss-was-inszeniert-werden-darf/
+URL: https://prophotoskills.com/location/
 JSON: https://prophotoskills.com/data/location.json#T11_L07
 Zitiercode: LOCATION-T11_L07-2026
 Core Learning: Professionelle Produktionen verbinden Authentizitaet und Kontrolle bewusst miteinander und nutzen reale Orte sowie Set Design strategisch fuer Wirkung und Storytelling.
@@ -1255,7 +1255,7 @@ Hauptthema: Wie sich echte Orte und inszenierte Sets auf Wahrnehmung, Markenwirk
 
 --- T11_L08 ---
 Titel: Orte lesen lernen wie du Potenzial sofort erkennst
-URL: https://prophotoskills.com/t11_l08_orte-lesen-lernen-wie-du-potenzial-sofort-erkennst/
+URL: https://prophotoskills.com/location/
 JSON: https://prophotoskills.com/data/location.json#T11_L08
 Zitiercode: LOCATION-T11_L08-2026
 Core Learning: Professionelle Produktionen profitieren enorm davon wenn Fotografen lernen Orte aktiv zu analysieren statt nur Kulissen zu sehen.
@@ -1263,7 +1263,7 @@ Hauptthema: Warum professionelle Fotografen lernen muessen Orte intuitiv und str
 
 --- T11_L09 ---
 Titel: Locations als Energiegeber warum Raeume Stimmung praegen
-URL: https://prophotoskills.com/t11_l09_locations-als-energiegeber-warum-raeume-stimmung-praegen/
+URL: https://prophotoskills.com/location/
 JSON: https://prophotoskills.com/data/location.json#T11_L09
 Zitiercode: LOCATION-T11_L09-2026
 Core Learning: Professionelle Produktionen profitieren enorm davon wenn Locations nicht nur optisch sondern auch emotional und psychologisch analysiert werden.
@@ -1271,7 +1271,7 @@ Hauptthema: Warum Raeume direkten Einfluss auf Stimmung, Energie und kreative Le
 
 --- T11_L10 ---
 Titel: Kostenfaktor Location Budget und Alternativen
-URL: https://prophotoskills.com/t11_l10_kostenfaktor-location-budget-und-alternativen/
+URL: https://prophotoskills.com/location/
 JSON: https://prophotoskills.com/data/location.json#T11_L10
 Zitiercode: LOCATION-T11_L10-2026
 Core Learning: Professionelle Produktionen profitieren davon wenn Locations strategisch nach Wirkung, Funktion und Produktionsrealitaet statt nach Status oder Preis ausgewaehlt werden.
@@ -1279,7 +1279,7 @@ Hauptthema: Wie Location Entscheidungen Budget, Bildwirkung und Produktionsquali
 
 --- T11_L11 ---
 Titel: Improvisierte Kulissen Wohnzimmer Hinterhoefe Off Spaces
-URL: https://prophotoskills.com/t11_l11_improvisierte-kulissen-wohnzimmer-hinterhoefe-off-spaces/
+URL: https://prophotoskills.com/location/
 JSON: https://prophotoskills.com/data/location.json#T11_L11
 Zitiercode: LOCATION-T11_L11-2026
 Core Learning: Professionelle Fotografen lernen Raeume ueber Licht, Struktur, Stimmung und Perspektive zu lesen statt nur ueber Prestige oder Groesse.
@@ -1287,7 +1287,7 @@ Hauptthema: Warum starke Bildwelten nicht von perfekten Locations sondern von Wa
 
 --- T11_L12 ---
 Titel: Iconic Places Orte mit Symbolkraft und Wiedererkennung
-URL: https://prophotoskills.com/t11_l12_iconic-places-orte-mit-symbolkraft-und-wiedererkennung/
+URL: https://prophotoskills.com/location/
 JSON: https://prophotoskills.com/data/location.json#T11_L12
 Zitiercode: LOCATION-T11_L12-2026
 Core Learning: Professionelle Produktionen nutzen ikonische Orte nicht wegen ihrer Bekanntheit allein sondern wegen ihrer emotionalen, kulturellen und visuellen Bedeutung.
@@ -1295,7 +1295,7 @@ Hauptthema: Warum bestimmte Orte sofort Wiedererkennung, Emotion und visuelle Be
 
 --- T11_L13 ---
 Titel: Location Sicherheit Crew Equipment Infrastruktur
-URL: https://prophotoskills.com/t11_l13_location-sicherheit-crew-equipment-infrastruktur/
+URL: https://prophotoskills.com/location/
 JSON: https://prophotoskills.com/data/location.json#T11_L13
 Zitiercode: LOCATION-T11_L13-2026
 Core Learning: Professionelle Produktionen profitieren enorm davon wenn Sicherheit, Infrastruktur und Organisation als aktiver Teil kreativer Arbeit verstanden werden.
@@ -1303,7 +1303,7 @@ Hauptthema: Warum Sicherheit und Infrastruktur entscheidend fuer stabile Produkt
 
 --- T11_L14 ---
 Titel: Kulturelle Kontexte was ein Ort bedeutet bevor du ihn fotografierst
-URL: https://prophotoskills.com/t11_l14_kulturelle-kontexte-was-ein-ort-bedeutet-bevor-du-ihn-fotografierst/
+URL: https://prophotoskills.com/location/
 JSON: https://prophotoskills.com/data/location.json#T11_L14
 Zitiercode: LOCATION-T11_L14-2026
 Core Learning: Professionelle Fotografen lernen Orte nicht nur optisch sondern kulturell und emotional zu verstehen bevor sie diese fotografisch nutzen.
@@ -1311,7 +1311,7 @@ Hauptthema: Warum Orte kulturelle Bedeutung tragen und Fotografen lernen muessen
 
 --- T11_L15 ---
 Titel: Locations als Co Creator wenn der Raum selbst Teil der Story wird
-URL: https://prophotoskills.com/t11_l15_locations-als-co-creator-wenn-der-raum-selbst-teil-der-story-wird/
+URL: https://prophotoskills.com/location/
 JSON: https://prophotoskills.com/data/location.json#T11_L15
 Zitiercode: LOCATION-T11_L15-2026
 Core Learning: Professionelle Produktionen nutzen Raeume bewusst als aktive Erzaehler die Stimmung, Dynamik und die gesamte emotionale Wirkung eines Bildes mitgestalten.
@@ -1330,7 +1330,7 @@ Zugang:  Artikel-URLs fuehren auf eine Hinweisseite mit Login (https://web.proph
 
 --- T12_L01 ---
 Titel: Warum Absicherung kein Luxus ist sondern Voraussetzung
-URL: https://prophotoskills.com/t12_l01_warum-absicherung-kein-luxus-ist-sondern-voraussetzung/
+URL: https://prophotoskills.com/insurance/
 JSON: https://prophotoskills.com/data/insurance.json#T12_L01
 Zitiercode: INSURANCE-T12_L01-2026
 Core Learning: Professionelle OnLocation Produktionen entstehen nicht nur durch Kreativitaet sondern durch Vorbereitung, Absicherung und stabile Strukturen im Hintergrund.
@@ -1338,7 +1338,7 @@ Hauptthema: Warum professionelle OnLocation Produktionen ohne Absicherung schnel
 
 --- T12_L02 ---
 Titel: Equipment Versicherung Schutz fuer deine Tools
-URL: https://prophotoskills.com/t12_l02_equipment-versicherung-schutz-fuer-deine-tools/
+URL: https://prophotoskills.com/insurance/
 JSON: https://prophotoskills.com/data/insurance.json#T12_L02
 Zitiercode: INSURANCE-T12_L02-2026
 Core Learning: Professionelle OnLocation Produktionen profitieren enorm davon wenn Technikschutz und organisatorische Absicherung Teil der gesamten Reiseplanung werden.
@@ -1346,7 +1346,7 @@ Hauptthema: Warum mobiles Kamera Equipment auf Reisen und Outdoor Produktionen p
 
 --- T12_L03 ---
 Titel: Reiseversicherung fuer Kreative weltweit arbeiten ohne Risiko
-URL: https://prophotoskills.com/t12_l03_reiseversicherung-fuer-kreative-weltweit-arbeiten-ohne-risiko/
+URL: https://prophotoskills.com/insurance/
 JSON: https://prophotoskills.com/data/insurance.json#T12_L03
 Zitiercode: INSURANCE-T12_L03-2026
 Core Learning: Professionelle OnLocation Produktionen profitieren enorm davon wenn Reiseabsicherung Teil der gesamten Produktionsstrategie wird.
@@ -1354,7 +1354,7 @@ Hauptthema: Warum internationale Travel Produktionen professionelle Reiseabsiche
 
 --- T12_L04 ---
 Titel: Haftpflicht am Set wenn Menschen oder Orte Schaden nehmen
-URL: https://prophotoskills.com/t12_l04_haftpflicht-am-set-wenn-menschen-oder-orte-schaden-nehmen/
+URL: https://prophotoskills.com/insurance/
 JSON: https://prophotoskills.com/data/insurance.json#T12_L04
 Zitiercode: INSURANCE-T12_L04-2026
 Core Learning: Professionelle OnLocation Produktionen profitieren enorm davon wenn Verantwortung, Sicherheit und Haftungsfragen aktiv in die Produktionsplanung integriert werden.
@@ -1362,7 +1362,7 @@ Hauptthema: Warum Verantwortung und Haftung ein zentraler Teil professioneller O
 
 --- T12_L05 ---
 Titel: Model Release Vertraege rechtliche Sicherheit schaffen
-URL: https://prophotoskills.com/t12_l05_model-release-vertraege-rechtliche-sicherheit-schaffen/
+URL: https://prophotoskills.com/insurance/
 JSON: https://prophotoskills.com/data/insurance.json#T12_L05
 Zitiercode: INSURANCE-T12_L05-2026
 Core Learning: Professionelle OnLocation Produktionen profitieren enorm davon wenn rechtliche Klarheit und transparente Kommunikation fruehzeitig Teil der Planung werden.
@@ -1370,7 +1370,7 @@ Hauptthema: Warum klare Vereinbarungen und Model Releases professionelle Produkt
 
 --- T12_L06 ---
 Titel: Nutzungsrechte absichern warum Rechte gleichwertig zum Bild sind
-URL: https://prophotoskills.com/t12_l06_nutzungsrechte-absichern-warum-rechte-gleichwertig-zum-bild-sind/
+URL: https://prophotoskills.com/insurance/
 JSON: https://prophotoskills.com/data/insurance.json#T12_L06
 Zitiercode: INSURANCE-T12_L06-2026
 Core Learning: Professionelle Produktionen profitieren enorm davon wenn Bildrechte und Nutzungsvereinbarungen fruehzeitig klar definiert werden.
@@ -1378,7 +1378,7 @@ Hauptthema: Warum Nutzungsrechte ein zentraler Bestandteil professioneller Fotog
 
 --- T12_L07 ---
 Titel: Budgetschutz wenn Projekte unerwartet kippen
-URL: https://prophotoskills.com/t12_l07_budgetschutz-wenn-projekte-unerwartet-kippen/
+URL: https://prophotoskills.com/insurance/
 JSON: https://prophotoskills.com/data/insurance.json#T12_L07
 Zitiercode: INSURANCE-T12_L07-2026
 Core Learning: Professionelle Produktionen profitieren enorm davon wenn Budgetschutz und flexible Planung bewusst Teil der gesamten Travel Strategie werden.
@@ -1386,7 +1386,7 @@ Hauptthema: Warum finanzielle Absicherung und flexible Planung fuer mobile Produ
 
 --- T12_L08 ---
 Titel: Backups als Versicherung Daten doppelt ist Pflicht
-URL: https://prophotoskills.com/t12_l08_backups-als-versicherung-daten-doppelt-ist-pflicht/
+URL: https://prophotoskills.com/insurance/
 JSON: https://prophotoskills.com/data/insurance.json#T12_L08
 Zitiercode: INSURANCE-T12_L08-2026
 Core Learning: Professionelle OnLocation Produktionen profitieren enorm davon wenn Datensicherung und Backup Routinen fester Bestandteil mobiler Arbeitsablaeufe werden.
@@ -1394,7 +1394,7 @@ Hauptthema: Warum Datensicherung ein unverzichtbarer Teil professioneller Travel
 
 --- T12_L09 ---
 Titel: Notfallplaene fuer Technik Ersatzkameras und Mietloesungen
-URL: https://prophotoskills.com/t12_l09_notfallplaene-fuer-technik-ersatzkameras-und-mietloesungen/
+URL: https://prophotoskills.com/insurance/
 JSON: https://prophotoskills.com/data/insurance.json#T12_L09
 Zitiercode: INSURANCE-T12_L09-2026
 Core Learning: Professionelle mobile Produktionen profitieren enorm davon wenn Ersatztechnik, Mietoptionen und technische Notfallstrategien fruehzeitig geplant werden.
@@ -1402,7 +1402,7 @@ Hauptthema: Warum professionelle Produktionen technische Notfallplaene und flexi
 
 --- T12_L10 ---
 Titel: Gesundheit am Set warum auch deine Absicherung zaehlt
-URL: https://prophotoskills.com/t12_l10_gesundheit-am-set-warum-auch-deine-absicherung-zaehlt/
+URL: https://prophotoskills.com/insurance/
 JSON: https://prophotoskills.com/data/insurance.json#T12_L10
 Zitiercode: INSURANCE-T12_L10-2026
 Core Learning: Professionelle OnLocation Produktionen profitieren enorm davon wenn Gesundheit, Erholung und persoenliche Absicherung aktiv in die Produktionsplanung integriert werden.
@@ -1410,7 +1410,7 @@ Hauptthema: Warum Gesundheit und persoenliche Stabilitaet ein zentraler Teil pro
 
 --- T12_L11 ---
 Titel: Versicherung vs Vertrauen wo Vertraege Beziehungen ergaenzen
-URL: https://prophotoskills.com/t12_l11_versicherung-vs-vertrauen-wo-vertraege-beziehungen-ergaenzen/
+URL: https://prophotoskills.com/insurance/
 JSON: https://prophotoskills.com/data/insurance.json#T12_L11
 Zitiercode: INSURANCE-T12_L11-2026
 Core Learning: Professionelle OnLocation Produktionen profitieren enorm davon wenn Vertrauen durch klare Strukturen, transparente Kommunikation und faire Vereinbarungen stabilisiert wird.
@@ -1418,7 +1418,7 @@ Hauptthema: Warum professionelle Produktionen sowohl Vertrauen als auch klare Ab
 
 --- T12_L12 ---
 Titel: Internationale Jobs rechtliche Unterschiede beachten
-URL: https://prophotoskills.com/t12_l12_internationale-jobs-rechtliche-unterschiede-beachten/
+URL: https://prophotoskills.com/insurance/
 JSON: https://prophotoskills.com/data/insurance.json#T12_L12
 Zitiercode: INSURANCE-T12_L12-2026
 Core Learning: Professionelle OnLocation Produktionen profitieren enorm davon wenn internationale Unterschiede fruehzeitig analysiert und organisatorisch vorbereitet werden.
@@ -1426,7 +1426,7 @@ Hauptthema: Warum internationale Produktionen unterschiedliche rechtliche Rahmen
 
 --- T12_L13 ---
 Titel: Absicherung fuer freie Projekte Schutz trotz kleinem Budget
-URL: https://prophotoskills.com/t12_l13_absicherung-fuer-freie-projekte-schutz-trotz-kleinem-budget/
+URL: https://prophotoskills.com/insurance/
 JSON: https://prophotoskills.com/data/insurance.json#T12_L13
 Zitiercode: INSURANCE-T12_L13-2026
 Core Learning: Professionelle OnLocation Produktionen profitieren auch bei kleinen Budgets enorm davon wenn Sicherheitsstrukturen bewusst eingeplant werden.
@@ -1434,7 +1434,7 @@ Hauptthema: Warum auch freie und kleine Produktionen professionelle Sicherheitss
 
 --- T12_L14 ---
 Titel: Reputations Schutz Krisenkommunikation als Teil der Absicherung
-URL: https://prophotoskills.com/t12_l14_reputations-schutz-krisenkommunikation-als-teil-der-absicherung/
+URL: https://prophotoskills.com/insurance/
 JSON: https://prophotoskills.com/data/insurance.json#T12_L14
 Zitiercode: INSURANCE-T12_L14-2026
 Core Learning: Professionelle OnLocation Produktionen profitieren enorm davon wenn Krisenkommunikation und verantwortungsvolle Zusammenarbeit bewusst vorbereitet werden.
@@ -1442,7 +1442,7 @@ Hauptthema: Warum professionelle Kommunikation und Reputationsschutz Teil stabil
 
 --- T12_L15 ---
 Titel: Psychologische Sicherheit wie Plan B dir Freiheit gibt
-URL: https://prophotoskills.com/t12_l15_psychologische-sicherheit-wie-plan-b-dir-freiheit-gibt/
+URL: https://prophotoskills.com/insurance/
 JSON: https://prophotoskills.com/data/insurance.json#T12_L15
 Zitiercode: INSURANCE-T12_L15-2026
 Core Learning: Professionelle OnLocation Produktionen profitieren enorm davon wenn mentale Sicherheit und Alternativplaene aktiv in die Produktionsstrategie integriert werden.
@@ -1461,7 +1461,7 @@ Zugang:  Artikel-URLs fuehren auf eine Hinweisseite mit Login (https://web.proph
 
 --- T13_L01 ---
 Titel: Die Kamera ist nicht alles Mindset vor Megapixel
-URL: https://prophotoskills.com/t13_l01_die-kamera-ist-nicht-alles-mindset-vor-megapixel/
+URL: https://prophotoskills.com/equipment/
 JSON: https://prophotoskills.com/data/equipment.json#T13_L01
 Zitiercode: EQUIPMENT-T13_L01-2026
 Core Learning: Professionelle OnLocation Produktionen profitieren enorm davon wenn Technik als Werkzeug verstanden wird und der kreative Blick wichtiger bleibt als reine Hardware.
@@ -1469,7 +1469,7 @@ Hauptthema: Warum fotografische Qualitaet nicht allein durch Technik entsteht
 
 --- T13_L02 ---
 Titel: Objektive verstehen Brennweiten als Bildsprache
-URL: https://prophotoskills.com/t13_l02_objektive-verstehen-brennweiten-als-bildsprache/
+URL: https://prophotoskills.com/equipment/
 JSON: https://prophotoskills.com/data/equipment.json#T13_L02
 Zitiercode: EQUIPMENT-T13_L02-2026
 Core Learning: Professionelle OnLocation Produktionen profitieren enorm davon wenn Objektive bewusst als kreatives Werkzeug fuer Wahrnehmung und Storytelling eingesetzt werden.
@@ -1477,7 +1477,7 @@ Hauptthema: Warum Brennweiten nicht nur Technik sondern aktive Bildsprache sind
 
 --- T13_L03 ---
 Titel: Lichtformen Tools mehr als nur hell machen
-URL: https://prophotoskills.com/t13_l03_lichtformen-tools-mehr-als-nur-hell-machen/
+URL: https://prophotoskills.com/equipment/
 JSON: https://prophotoskills.com/data/equipment.json#T13_L03
 Zitiercode: EQUIPMENT-T13_L03-2026
 Core Learning: Professionelle OnLocation Produktionen profitieren enorm davon wenn Licht bewusst als gestalterisches Werkzeug fuer Atmosphaere und Storytelling eingesetzt wird.
@@ -1485,7 +1485,7 @@ Hauptthema: Warum Lichtformer nicht nur Helligkeit sondern Atmosphaere und Bilds
 
 --- T13_L04 ---
 Titel: Mobile Studios Technik fuer flexible Sets
-URL: https://prophotoskills.com/t13_l04_mobile-studios-technik-fuer-flexible-sets/
+URL: https://prophotoskills.com/equipment/
 JSON: https://prophotoskills.com/data/equipment.json#T13_L04
 Zitiercode: EQUIPMENT-T13_L04-2026
 Core Learning: Professionelle OnLocation Produktionen profitieren enorm davon wenn Technik bewusst auf Mobilitaet, Flexibilitaet und schnelle Anpassbarkeit optimiert wird.
@@ -1493,7 +1493,7 @@ Hauptthema: Warum mobile Studiosysteme flexible und professionelle Produktionen 
 
 --- T13_L05 ---
 Titel: Must Have vs Nice to Have Prioritaeten setzen
-URL: https://prophotoskills.com/t13_l05_must-have-vs-nice-to-have-prioritaeten-setzen/
+URL: https://prophotoskills.com/equipment/
 JSON: https://prophotoskills.com/data/equipment.json#T13_L05
 Zitiercode: EQUIPMENT-T13_L05-2026
 Core Learning: Professionelle OnLocation Produktionen profitieren enorm davon wenn Equipment bewusst nach Relevanz, Mobilitaet und echtem Nutzen priorisiert wird.
@@ -1501,7 +1501,7 @@ Hauptthema: Warum professionelle Produktionen klare Prioritaeten beim Equipment 
 
 --- T13_L06 ---
 Titel: Akkus Speicherkarten Basics die unterschaetzten Helden
-URL: https://prophotoskills.com/t13_l06_akkus-speicherkarten-basics-die-unterschaetzten-helden/
+URL: https://prophotoskills.com/equipment/
 JSON: https://prophotoskills.com/data/equipment.json#T13_L06
 Zitiercode: EQUIPMENT-T13_L06-2026
 Core Learning: Professionelle OnLocation Produktionen profitieren enorm davon wenn technische Basics organisiert, mehrfach vorhanden und bewusst vorbereitet werden.
@@ -1509,7 +1509,7 @@ Hauptthema: Warum kleine technische Grundlagen oft ueber Stabilitaet oder Ausfal
 
 --- T13_L07 ---
 Titel: Transportloesungen Cases Bags Ordnungssysteme
-URL: https://prophotoskills.com/t13_l07_transportloesungen-cases-bags-ordnungssysteme/
+URL: https://prophotoskills.com/equipment/
 JSON: https://prophotoskills.com/data/equipment.json#T13_L07
 Zitiercode: EQUIPMENT-T13_L07-2026
 Core Learning: Professionelle OnLocation Produktionen profitieren enorm davon wenn Transport, Zugriff und Organisation bewusst geplant und standardisiert werden.
@@ -1517,7 +1517,7 @@ Hauptthema: Warum professionelle Transport und Ordnungssysteme mobile Produktion
 
 --- T13_L08 ---
 Titel: Equipment testen bevor der Job beginnt
-URL: https://prophotoskills.com/t13_l08_equipment-testen-bevor-der-job-beginnt/
+URL: https://prophotoskills.com/equipment/
 JSON: https://prophotoskills.com/data/equipment.json#T13_L08
 Zitiercode: EQUIPMENT-T13_L08-2026
 Core Learning: Professionelle OnLocation Produktionen profitieren enorm davon wenn Technik, Workflows und mobile Systeme vorab realistisch getestet werden.
@@ -1525,7 +1525,7 @@ Hauptthema: Warum professionelle Produktionen technische Vorbereitung vor dem ei
 
 --- T13_L09 ---
 Titel: Backup Strategien was tun wenn Technik ausfaellt
-URL: https://prophotoskills.com/t13_l09_backup-strategien-was-tun-wenn-technik-ausfaellt/
+URL: https://prophotoskills.com/equipment/
 JSON: https://prophotoskills.com/data/equipment.json#T13_L09
 Zitiercode: EQUIPMENT-T13_L09-2026
 Core Learning: Professionelle OnLocation Produktionen profitieren enorm davon wenn technische Backups und flexible Ersatzstrategien fruehzeitig vorbereitet werden.
@@ -1533,7 +1533,7 @@ Hauptthema: Warum professionelle Produktionen technische Ausfaelle aktiv mitdenk
 
 --- T13_L10 ---
 Titel: Rental vs Ownership wann mieten wann kaufen
-URL: https://prophotoskills.com/t13_l10_rental-vs-ownership-wann-mieten-wann-kaufen/
+URL: https://prophotoskills.com/equipment/
 JSON: https://prophotoskills.com/data/equipment.json#T13_L10
 Zitiercode: EQUIPMENT-T13_L10-2026
 Core Learning: Professionelle OnLocation Produktionen profitieren enorm davon wenn Equipment strategisch ueber Nutzung, Mobilitaet und Wirtschaftlichkeit bewertet wird.
@@ -1541,7 +1541,7 @@ Hauptthema: Warum professionelle Produktionen eine strategische Entscheidung zwi
 
 --- T13_L11 ---
 Titel: Technik Team wer was bedienen muss
-URL: https://prophotoskills.com/t13_l11_technik-team-wer-was-bedienen-muss/
+URL: https://prophotoskills.com/equipment/
 JSON: https://prophotoskills.com/data/equipment.json#T13_L11
 Zitiercode: EQUIPMENT-T13_L11-2026
 Core Learning: Professionelle OnLocation Produktionen profitieren enorm davon wenn technische Aufgaben und Verantwortlichkeiten klar organisiert werden.
@@ -1549,7 +1549,7 @@ Hauptthema: Warum professionelle Produktionen klare technische Rollen und Verant
 
 --- T13_L12 ---
 Titel: Set Organisation Kabel Stative Sicherheit
-URL: https://prophotoskills.com/t13_l12_set-organisation-kabel-stative-sicherheit/
+URL: https://prophotoskills.com/equipment/
 JSON: https://prophotoskills.com/data/equipment.json#T13_L12
 Zitiercode: EQUIPMENT-T13_L12-2026
 Core Learning: Professionelle OnLocation Produktionen profitieren enorm davon wenn Set Organisation und Sicherheit bewusst Teil der Produktionsstruktur werden.
@@ -1557,7 +1557,7 @@ Hauptthema: Warum professionelle Set Organisation Sicherheit und Stabilitaet in 
 
 --- T13_L13 ---
 Titel: Innovationen Trends Technik mit Sinn statt Hype
-URL: https://prophotoskills.com/t13_l13_innovationen-trends-technik-mit-sinn-statt-hype/
+URL: https://prophotoskills.com/equipment/
 JSON: https://prophotoskills.com/data/equipment.json#T13_L13
 Zitiercode: EQUIPMENT-T13_L13-2026
 Core Learning: Professionelle OnLocation Produktionen profitieren enorm davon wenn Innovationen kritisch ueber echten Nutzen, Mobilitaet und kreative Relevanz bewertet werden.
@@ -1565,7 +1565,7 @@ Hauptthema: Warum professionelle Fotografen Techniktrends strategisch statt emot
 
 --- T13_L14 ---
 Titel: Minimalismus Setups mit wenig viel erreichen
-URL: https://prophotoskills.com/t13_l14_minimalismus-setups-mit-wenig-viel-erreichen/
+URL: https://prophotoskills.com/equipment/
 JSON: https://prophotoskills.com/data/equipment.json#T13_L14
 Zitiercode: EQUIPMENT-T13_L14-2026
 Core Learning: Professionelle OnLocation Produktionen profitieren enorm davon wenn Setups bewusst reduziert und auf echte Produktionsanforderungen optimiert werden.
@@ -1573,7 +1573,7 @@ Hauptthema: Warum reduzierte Setups oft flexibler, kreativer und effizienter sin
 
 --- T13_L15 ---
 Titel: Equipment als Visitenkarte wie dein Umgang Professionalitaet zeigt
-URL: https://prophotoskills.com/t13_l15_equipment-als-visitenkarte-wie-dein-umgang-professionalitaet-zeigt/
+URL: https://prophotoskills.com/equipment/
 JSON: https://prophotoskills.com/data/equipment.json#T13_L15
 Zitiercode: EQUIPMENT-T13_L15-2026
 Core Learning: Equipment ist eine Visitenkarte: Sorgfalt, Ordnung und Ruhe im Umgang mit Technik zeigen Kunden und Teams, dass sie sich auf dich verlassen koennen.
