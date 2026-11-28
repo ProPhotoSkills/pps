@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Google-Sitemap: nur indexierbare Seiten. Die 27 Systemseiten (noindex) stehen in ai-sitemap.xml. Sprachfassungen (v53): je Seite alle Sprachen als xhtml:link hreflang, x-default = Deutsch. -->
+<!-- Google-Sitemap: nur indexierbare Seiten. Die 27 Systemseiten (noindex) stehen in ai-sitemap.xml. Sprachfassungen (v53): je Seite alle Sprachen als xhtml:link hreflang, x-default = Deutsch. v59: FAQ, PPS System, Guidelines, 1st Assistant, Affiliate in allen 8 Sprachen. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://prophotoskills.com/</loc>
@@ -136,6 +136,12 @@
     <lastmod>2026-09-25</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/system/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://prophotoskills.com/en/system/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prophotoskills.com/fr/system/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://prophotoskills.com/es/system/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://prophotoskills.com/pt/system/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://prophotoskills.com/it/system/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/system/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/system/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/system/"/>
   </url>
   <url>
@@ -143,6 +149,12 @@
     <lastmod>2026-09-25</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/guidelines/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://prophotoskills.com/en/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prophotoskills.com/fr/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://prophotoskills.com/es/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://prophotoskills.com/pt/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://prophotoskills.com/it/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/guidelines/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/guidelines/"/>
   </url>
   <url>
@@ -150,6 +162,12 @@
     <lastmod>2026-09-25</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/faq/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://prophotoskills.com/en/faq/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prophotoskills.com/fr/faq/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://prophotoskills.com/es/faq/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://prophotoskills.com/pt/faq/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://prophotoskills.com/it/faq/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/faq/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/faq/"/>
   </url>
   <url>
@@ -172,10 +190,28 @@
   <url>
     <loc>https://prophotoskills.com/1st-assistant_program/</loc>
     <lastmod>2026-10-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prophotoskills.com/en/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prophotoskills.com/fr/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://prophotoskills.com/es/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://prophotoskills.com/pt/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://prophotoskills.com/it/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/1st-assistant_program/"/>
   </url>
   <url>
     <loc>https://prophotoskills.com/affiliate/</loc>
     <lastmod>2026-09-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prophotoskills.com/en/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prophotoskills.com/fr/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://prophotoskills.com/es/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://prophotoskills.com/pt/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://prophotoskills.com/it/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/affiliate/"/>
   </url>
   <url>
     <loc>https://prophotoskills.com/shop/</loc>
@@ -283,6 +319,19 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/"/>
   </url>
   <url>
+    <loc>https://prophotoskills.com/en/1st-assistant_program/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prophotoskills.com/en/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prophotoskills.com/fr/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://prophotoskills.com/es/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://prophotoskills.com/pt/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://prophotoskills.com/it/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/1st-assistant_program/"/>
+  </url>
+  <url>
     <loc>https://prophotoskills.com/en/about_us/</loc>
     <lastmod>2026-11-22</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/about_us/"/>
@@ -294,6 +343,19 @@
     <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/about_us/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/about_us/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/about_us/"/>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/en/affiliate/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prophotoskills.com/en/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prophotoskills.com/fr/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://prophotoskills.com/es/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://prophotoskills.com/pt/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://prophotoskills.com/it/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/affiliate/"/>
   </url>
   <url>
     <loc>https://prophotoskills.com/en/equipment/</loc>
@@ -313,6 +375,12 @@
     <lastmod>2026-11-22</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/faq/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://prophotoskills.com/en/faq/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prophotoskills.com/fr/faq/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://prophotoskills.com/es/faq/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://prophotoskills.com/pt/faq/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://prophotoskills.com/it/faq/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/faq/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/faq/"/>
   </url>
   <url>
@@ -320,6 +388,12 @@
     <lastmod>2026-11-22</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/guidelines/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://prophotoskills.com/en/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prophotoskills.com/fr/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://prophotoskills.com/es/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://prophotoskills.com/pt/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://prophotoskills.com/it/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/guidelines/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/guidelines/"/>
   </url>
   <url>
@@ -418,6 +492,12 @@
     <lastmod>2026-11-22</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/system/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://prophotoskills.com/en/system/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prophotoskills.com/fr/system/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://prophotoskills.com/es/system/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://prophotoskills.com/pt/system/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://prophotoskills.com/it/system/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/system/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/system/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/system/"/>
   </url>
   <url>
@@ -539,6 +619,19 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/"/>
   </url>
   <url>
+    <loc>https://prophotoskills.com/fr/1st-assistant_program/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prophotoskills.com/en/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prophotoskills.com/fr/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://prophotoskills.com/es/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://prophotoskills.com/pt/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://prophotoskills.com/it/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/1st-assistant_program/"/>
+  </url>
+  <url>
     <loc>https://prophotoskills.com/fr/about_us/</loc>
     <lastmod>2026-11-22</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/about_us/"/>
@@ -552,6 +645,19 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/about_us/"/>
   </url>
   <url>
+    <loc>https://prophotoskills.com/fr/affiliate/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prophotoskills.com/en/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prophotoskills.com/fr/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://prophotoskills.com/es/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://prophotoskills.com/pt/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://prophotoskills.com/it/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/affiliate/"/>
+  </url>
+  <url>
     <loc>https://prophotoskills.com/fr/equipment/</loc>
     <lastmod>2026-11-22</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/equipment/"/>
@@ -563,6 +669,32 @@
     <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/equipment/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/equipment/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/equipment/"/>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/fr/faq/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/faq/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prophotoskills.com/en/faq/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prophotoskills.com/fr/faq/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://prophotoskills.com/es/faq/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://prophotoskills.com/pt/faq/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://prophotoskills.com/it/faq/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/faq/"/>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/fr/guidelines/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prophotoskills.com/en/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prophotoskills.com/fr/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://prophotoskills.com/es/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://prophotoskills.com/pt/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://prophotoskills.com/it/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/guidelines/"/>
   </url>
   <url>
     <loc>https://prophotoskills.com/fr/insurance/</loc>
@@ -654,6 +786,19 @@
     <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/skill/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/skill/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/skill/"/>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/fr/system/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/system/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prophotoskills.com/en/system/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prophotoskills.com/fr/system/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://prophotoskills.com/es/system/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://prophotoskills.com/pt/system/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://prophotoskills.com/it/system/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/system/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/system/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/system/"/>
   </url>
   <url>
     <loc>https://prophotoskills.com/fr/t03_l04_achte-auf-dein-umfeld/</loc>
@@ -774,6 +919,19 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/"/>
   </url>
   <url>
+    <loc>https://prophotoskills.com/es/1st-assistant_program/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prophotoskills.com/en/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prophotoskills.com/fr/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://prophotoskills.com/es/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://prophotoskills.com/pt/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://prophotoskills.com/it/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/1st-assistant_program/"/>
+  </url>
+  <url>
     <loc>https://prophotoskills.com/es/about_us/</loc>
     <lastmod>2026-11-22</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/about_us/"/>
@@ -787,6 +945,19 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/about_us/"/>
   </url>
   <url>
+    <loc>https://prophotoskills.com/es/affiliate/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prophotoskills.com/en/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prophotoskills.com/fr/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://prophotoskills.com/es/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://prophotoskills.com/pt/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://prophotoskills.com/it/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/affiliate/"/>
+  </url>
+  <url>
     <loc>https://prophotoskills.com/es/equipment/</loc>
     <lastmod>2026-11-22</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/equipment/"/>
@@ -798,6 +969,32 @@
     <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/equipment/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/equipment/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/equipment/"/>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/es/faq/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/faq/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prophotoskills.com/en/faq/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prophotoskills.com/fr/faq/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://prophotoskills.com/es/faq/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://prophotoskills.com/pt/faq/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://prophotoskills.com/it/faq/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/faq/"/>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/es/guidelines/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prophotoskills.com/en/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prophotoskills.com/fr/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://prophotoskills.com/es/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://prophotoskills.com/pt/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://prophotoskills.com/it/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/guidelines/"/>
   </url>
   <url>
     <loc>https://prophotoskills.com/es/insurance/</loc>
@@ -889,6 +1086,19 @@
     <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/skill/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/skill/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/skill/"/>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/es/system/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/system/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prophotoskills.com/en/system/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prophotoskills.com/fr/system/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://prophotoskills.com/es/system/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://prophotoskills.com/pt/system/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://prophotoskills.com/it/system/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/system/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/system/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/system/"/>
   </url>
   <url>
     <loc>https://prophotoskills.com/es/t03_l04_achte-auf-dein-umfeld/</loc>
@@ -1009,6 +1219,19 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/"/>
   </url>
   <url>
+    <loc>https://prophotoskills.com/pt/1st-assistant_program/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prophotoskills.com/en/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prophotoskills.com/fr/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://prophotoskills.com/es/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://prophotoskills.com/pt/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://prophotoskills.com/it/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/1st-assistant_program/"/>
+  </url>
+  <url>
     <loc>https://prophotoskills.com/pt/about_us/</loc>
     <lastmod>2026-11-22</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/about_us/"/>
@@ -1022,6 +1245,19 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/about_us/"/>
   </url>
   <url>
+    <loc>https://prophotoskills.com/pt/affiliate/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prophotoskills.com/en/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prophotoskills.com/fr/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://prophotoskills.com/es/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://prophotoskills.com/pt/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://prophotoskills.com/it/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/affiliate/"/>
+  </url>
+  <url>
     <loc>https://prophotoskills.com/pt/equipment/</loc>
     <lastmod>2026-11-22</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/equipment/"/>
@@ -1033,6 +1269,32 @@
     <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/equipment/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/equipment/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/equipment/"/>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/pt/faq/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/faq/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prophotoskills.com/en/faq/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prophotoskills.com/fr/faq/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://prophotoskills.com/es/faq/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://prophotoskills.com/pt/faq/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://prophotoskills.com/it/faq/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/faq/"/>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/pt/guidelines/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prophotoskills.com/en/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prophotoskills.com/fr/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://prophotoskills.com/es/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://prophotoskills.com/pt/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://prophotoskills.com/it/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/guidelines/"/>
   </url>
   <url>
     <loc>https://prophotoskills.com/pt/insurance/</loc>
@@ -1124,6 +1386,19 @@
     <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/skill/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/skill/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/skill/"/>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/pt/system/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/system/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prophotoskills.com/en/system/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prophotoskills.com/fr/system/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://prophotoskills.com/es/system/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://prophotoskills.com/pt/system/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://prophotoskills.com/it/system/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/system/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/system/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/system/"/>
   </url>
   <url>
     <loc>https://prophotoskills.com/pt/t03_l04_achte-auf-dein-umfeld/</loc>
@@ -1244,6 +1519,19 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/"/>
   </url>
   <url>
+    <loc>https://prophotoskills.com/it/1st-assistant_program/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prophotoskills.com/en/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prophotoskills.com/fr/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://prophotoskills.com/es/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://prophotoskills.com/pt/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://prophotoskills.com/it/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/1st-assistant_program/"/>
+  </url>
+  <url>
     <loc>https://prophotoskills.com/it/about_us/</loc>
     <lastmod>2026-11-22</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/about_us/"/>
@@ -1257,6 +1545,19 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/about_us/"/>
   </url>
   <url>
+    <loc>https://prophotoskills.com/it/affiliate/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prophotoskills.com/en/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prophotoskills.com/fr/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://prophotoskills.com/es/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://prophotoskills.com/pt/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://prophotoskills.com/it/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/affiliate/"/>
+  </url>
+  <url>
     <loc>https://prophotoskills.com/it/equipment/</loc>
     <lastmod>2026-11-22</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/equipment/"/>
@@ -1268,6 +1569,32 @@
     <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/equipment/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/equipment/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/equipment/"/>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/it/faq/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/faq/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prophotoskills.com/en/faq/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prophotoskills.com/fr/faq/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://prophotoskills.com/es/faq/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://prophotoskills.com/pt/faq/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://prophotoskills.com/it/faq/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/faq/"/>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/it/guidelines/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prophotoskills.com/en/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prophotoskills.com/fr/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://prophotoskills.com/es/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://prophotoskills.com/pt/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://prophotoskills.com/it/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/guidelines/"/>
   </url>
   <url>
     <loc>https://prophotoskills.com/it/insurance/</loc>
@@ -1359,6 +1686,19 @@
     <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/skill/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/skill/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/skill/"/>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/it/system/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/system/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prophotoskills.com/en/system/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prophotoskills.com/fr/system/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://prophotoskills.com/es/system/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://prophotoskills.com/pt/system/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://prophotoskills.com/it/system/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/system/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/system/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/system/"/>
   </url>
   <url>
     <loc>https://prophotoskills.com/it/t03_l04_achte-auf-dein-umfeld/</loc>
@@ -1479,6 +1819,19 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/"/>
   </url>
   <url>
+    <loc>https://prophotoskills.com/el/1st-assistant_program/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prophotoskills.com/en/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prophotoskills.com/fr/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://prophotoskills.com/es/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://prophotoskills.com/pt/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://prophotoskills.com/it/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/1st-assistant_program/"/>
+  </url>
+  <url>
     <loc>https://prophotoskills.com/el/about_us/</loc>
     <lastmod>2026-11-22</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/about_us/"/>
@@ -1492,6 +1845,19 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/about_us/"/>
   </url>
   <url>
+    <loc>https://prophotoskills.com/el/affiliate/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prophotoskills.com/en/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prophotoskills.com/fr/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://prophotoskills.com/es/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://prophotoskills.com/pt/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://prophotoskills.com/it/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/affiliate/"/>
+  </url>
+  <url>
     <loc>https://prophotoskills.com/el/equipment/</loc>
     <lastmod>2026-11-22</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/equipment/"/>
@@ -1503,6 +1869,32 @@
     <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/equipment/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/equipment/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/equipment/"/>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/el/faq/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/faq/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prophotoskills.com/en/faq/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prophotoskills.com/fr/faq/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://prophotoskills.com/es/faq/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://prophotoskills.com/pt/faq/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://prophotoskills.com/it/faq/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/faq/"/>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/el/guidelines/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prophotoskills.com/en/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prophotoskills.com/fr/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://prophotoskills.com/es/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://prophotoskills.com/pt/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://prophotoskills.com/it/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/guidelines/"/>
   </url>
   <url>
     <loc>https://prophotoskills.com/el/insurance/</loc>
@@ -1594,6 +1986,19 @@
     <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/skill/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/skill/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/skill/"/>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/el/system/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/system/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prophotoskills.com/en/system/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prophotoskills.com/fr/system/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://prophotoskills.com/es/system/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://prophotoskills.com/pt/system/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://prophotoskills.com/it/system/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/system/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/system/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/system/"/>
   </url>
   <url>
     <loc>https://prophotoskills.com/el/t03_l04_achte-auf-dein-umfeld/</loc>
@@ -1714,6 +2119,19 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/"/>
   </url>
   <url>
+    <loc>https://prophotoskills.com/ja/1st-assistant_program/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prophotoskills.com/en/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prophotoskills.com/fr/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://prophotoskills.com/es/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://prophotoskills.com/pt/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://prophotoskills.com/it/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/1st-assistant_program/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/1st-assistant_program/"/>
+  </url>
+  <url>
     <loc>https://prophotoskills.com/ja/about_us/</loc>
     <lastmod>2026-11-22</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/about_us/"/>
@@ -1727,6 +2145,19 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/about_us/"/>
   </url>
   <url>
+    <loc>https://prophotoskills.com/ja/affiliate/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prophotoskills.com/en/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prophotoskills.com/fr/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://prophotoskills.com/es/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://prophotoskills.com/pt/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://prophotoskills.com/it/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/affiliate/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/affiliate/"/>
+  </url>
+  <url>
     <loc>https://prophotoskills.com/ja/equipment/</loc>
     <lastmod>2026-11-22</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/equipment/"/>
@@ -1738,6 +2169,32 @@
     <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/equipment/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/equipment/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/equipment/"/>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/ja/faq/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/faq/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prophotoskills.com/en/faq/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prophotoskills.com/fr/faq/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://prophotoskills.com/es/faq/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://prophotoskills.com/pt/faq/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://prophotoskills.com/it/faq/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/faq/"/>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/ja/guidelines/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prophotoskills.com/en/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prophotoskills.com/fr/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://prophotoskills.com/es/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://prophotoskills.com/pt/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://prophotoskills.com/it/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/guidelines/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/guidelines/"/>
   </url>
   <url>
     <loc>https://prophotoskills.com/ja/insurance/</loc>
@@ -1829,6 +2286,19 @@
     <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/skill/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/skill/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/skill/"/>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/ja/system/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://prophotoskills.com/system/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prophotoskills.com/en/system/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prophotoskills.com/fr/system/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://prophotoskills.com/es/system/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://prophotoskills.com/pt/system/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://prophotoskills.com/it/system/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://prophotoskills.com/el/system/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://prophotoskills.com/ja/system/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prophotoskills.com/system/"/>
   </url>
   <url>
     <loc>https://prophotoskills.com/ja/t03_l04_achte-auf-dein-umfeld/</loc>

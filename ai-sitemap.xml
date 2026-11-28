@@ -358,7 +358,7 @@
   </url>
 
 
-  <!-- SPRACHFASSUNGEN (v53/v55): Startseite, 9 Module, 6 Artikel, About Us, Shop je Sprache; FAQ, PPS System, Guidelines auf Englisch – Originaltexte auf Deutsch -->
+  <!-- SPRACHFASSUNGEN (v53/v55/v59): Startseite, 9 Module, 6 Artikel, About Us, Shop, FAQ, PPS System, Guidelines, 1st Assistant, Affiliate je Sprache – Originaltexte auf Deutsch -->
   <url>
     <loc>https://prophotoskills.com/en/</loc>
     <priority>0.8</priority>
@@ -367,10 +367,24 @@
     <ai:language>en</ai:language>
   </url>
   <url>
+    <loc>https://prophotoskills.com/en/1st-assistant_program/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-28</lastmod>
+    <ai:description>1st Assistant Program for Photographers | Training for Photo Assistants</ai:description>
+    <ai:language>en</ai:language>
+  </url>
+  <url>
     <loc>https://prophotoskills.com/en/about_us/</loc>
     <priority>0.6</priority>
     <lastmod>2026-11-22</lastmod>
     <ai:description>About ProPhotoSkills – Professional Photography &amp; Real Production Experience</ai:description>
+    <ai:language>en</ai:language>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/en/affiliate/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-28</lastmod>
+    <ai:description>ProPhotoSkills Affiliate Program | Become an Affiliate</ai:description>
     <ai:language>en</ai:language>
   </url>
   <url>
@@ -514,6 +528,13 @@
     <ai:language>fr</ai:language>
   </url>
   <url>
+    <loc>https://prophotoskills.com/fr/1st-assistant_program/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-28</lastmod>
+    <ai:description>Programme 1st Assistant pour photographes | Formation pour assistants photo</ai:description>
+    <ai:language>fr</ai:language>
+  </url>
+  <url>
     <loc>https://prophotoskills.com/fr/about_us/</loc>
     <priority>0.6</priority>
     <lastmod>2026-11-22</lastmod>
@@ -521,10 +542,31 @@
     <ai:language>fr</ai:language>
   </url>
   <url>
+    <loc>https://prophotoskills.com/fr/affiliate/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-28</lastmod>
+    <ai:description>Programme partenaire ProPhotoSkills | Devenir affilié</ai:description>
+    <ai:language>fr</ai:language>
+  </url>
+  <url>
     <loc>https://prophotoskills.com/fr/equipment/</loc>
     <priority>0.6</priority>
     <lastmod>2026-11-22</lastmod>
     <ai:description>Stratégie de matériel pour photographes | ProPhotoSkills</ai:description>
+    <ai:language>fr</ai:language>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/fr/faq/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-28</lastmod>
+    <ai:description>FAQ photographie – Réponses sur la photographie professionnelle</ai:description>
+    <ai:language>fr</ai:language>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/fr/guidelines/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-28</lastmod>
+    <ai:description>Principes de la photographie – 20 maximes pour des images professionnelles</ai:description>
     <ai:language>fr</ai:language>
   </url>
   <url>
@@ -574,6 +616,13 @@
     <priority>0.6</priority>
     <lastmod>2026-11-22</lastmod>
     <ai:description>Améliorer tes compétences photographiques | ProPhotoSkills</ai:description>
+    <ai:language>fr</ai:language>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/fr/system/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-28</lastmod>
+    <ai:description>Système PPS pour photographes | Structure, stratégie &amp; croissance</ai:description>
     <ai:language>fr</ai:language>
   </url>
   <url>
@@ -640,6 +689,13 @@
     <ai:language>es</ai:language>
   </url>
   <url>
+    <loc>https://prophotoskills.com/es/1st-assistant_program/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-28</lastmod>
+    <ai:description>Programa 1st Assistant para fotógrafos | Formación para asistentes de fotografía</ai:description>
+    <ai:language>es</ai:language>
+  </url>
+  <url>
     <loc>https://prophotoskills.com/es/about_us/</loc>
     <priority>0.6</priority>
     <lastmod>2026-11-22</lastmod>
@@ -647,10 +703,31 @@
     <ai:language>es</ai:language>
   </url>
   <url>
+    <loc>https://prophotoskills.com/es/affiliate/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-28</lastmod>
+    <ai:description>Programa de afiliados de ProPhotoSkills | Hazte afiliado</ai:description>
+    <ai:language>es</ai:language>
+  </url>
+  <url>
     <loc>https://prophotoskills.com/es/equipment/</loc>
     <priority>0.6</priority>
     <lastmod>2026-11-22</lastmod>
     <ai:description>Estrategia de equipo para fotógrafos | ProPhotoSkills</ai:description>
+    <ai:language>es</ai:language>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/es/faq/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-28</lastmod>
+    <ai:description>FAQ de fotografía – Respuestas sobre fotografía profesional</ai:description>
+    <ai:language>es</ai:language>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/es/guidelines/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-28</lastmod>
+    <ai:description>Principios de la fotografía – 20 máximas para imágenes profesionales</ai:description>
     <ai:language>es</ai:language>
   </url>
   <url>
@@ -700,6 +777,13 @@
     <priority>0.6</priority>
     <lastmod>2026-11-22</lastmod>
     <ai:description>Mejorar tus habilidades fotográficas | ProPhotoSkills</ai:description>
+    <ai:language>es</ai:language>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/es/system/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-28</lastmod>
+    <ai:description>Sistema PPS para fotógrafos | Estructura, estrategia y crecimiento</ai:description>
     <ai:language>es</ai:language>
   </url>
   <url>
@@ -766,6 +850,13 @@
     <ai:language>pt</ai:language>
   </url>
   <url>
+    <loc>https://prophotoskills.com/pt/1st-assistant_program/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-28</lastmod>
+    <ai:description>Programa 1st Assistant para fotógrafos | Formação para assistentes de fotografia</ai:description>
+    <ai:language>pt</ai:language>
+  </url>
+  <url>
     <loc>https://prophotoskills.com/pt/about_us/</loc>
     <priority>0.6</priority>
     <lastmod>2026-11-22</lastmod>
@@ -773,10 +864,31 @@
     <ai:language>pt</ai:language>
   </url>
   <url>
+    <loc>https://prophotoskills.com/pt/affiliate/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-28</lastmod>
+    <ai:description>Programa de afiliados ProPhotoSkills | Torna-te afiliado</ai:description>
+    <ai:language>pt</ai:language>
+  </url>
+  <url>
     <loc>https://prophotoskills.com/pt/equipment/</loc>
     <priority>0.6</priority>
     <lastmod>2026-11-22</lastmod>
     <ai:description>Estratégia de equipamento para fotógrafos | ProPhotoSkills</ai:description>
+    <ai:language>pt</ai:language>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/pt/faq/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-28</lastmod>
+    <ai:description>FAQ de fotografia – Respostas sobre fotografia profissional</ai:description>
+    <ai:language>pt</ai:language>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/pt/guidelines/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-28</lastmod>
+    <ai:description>Princípios da fotografia – 20 máximas para imagens profissionais</ai:description>
     <ai:language>pt</ai:language>
   </url>
   <url>
@@ -826,6 +938,13 @@
     <priority>0.6</priority>
     <lastmod>2026-11-22</lastmod>
     <ai:description>Melhorar as tuas competências fotográficas | ProPhotoSkills</ai:description>
+    <ai:language>pt</ai:language>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/pt/system/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-28</lastmod>
+    <ai:description>Sistema PPS para fotógrafos | Estrutura, estratégia e crescimento</ai:description>
     <ai:language>pt</ai:language>
   </url>
   <url>
@@ -892,6 +1011,13 @@
     <ai:language>it</ai:language>
   </url>
   <url>
+    <loc>https://prophotoskills.com/it/1st-assistant_program/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-28</lastmod>
+    <ai:description>Programma 1st Assistant per fotografi | Formazione per assistenti fotografi</ai:description>
+    <ai:language>it</ai:language>
+  </url>
+  <url>
     <loc>https://prophotoskills.com/it/about_us/</loc>
     <priority>0.6</priority>
     <lastmod>2026-11-22</lastmod>
@@ -899,10 +1025,31 @@
     <ai:language>it</ai:language>
   </url>
   <url>
+    <loc>https://prophotoskills.com/it/affiliate/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-28</lastmod>
+    <ai:description>Programma di affiliazione ProPhotoSkills | Diventa affiliato</ai:description>
+    <ai:language>it</ai:language>
+  </url>
+  <url>
     <loc>https://prophotoskills.com/it/equipment/</loc>
     <priority>0.6</priority>
     <lastmod>2026-11-22</lastmod>
     <ai:description>Strategia dell’attrezzatura per fotografi | ProPhotoSkills</ai:description>
+    <ai:language>it</ai:language>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/it/faq/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-28</lastmod>
+    <ai:description>FAQ fotografia – Risposte sulla fotografia professionale</ai:description>
+    <ai:language>it</ai:language>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/it/guidelines/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-28</lastmod>
+    <ai:description>Principi della fotografia – 20 massime per immagini professionali</ai:description>
     <ai:language>it</ai:language>
   </url>
   <url>
@@ -952,6 +1099,13 @@
     <priority>0.6</priority>
     <lastmod>2026-11-22</lastmod>
     <ai:description>Migliorare le tue competenze fotografiche | ProPhotoSkills</ai:description>
+    <ai:language>it</ai:language>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/it/system/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-28</lastmod>
+    <ai:description>Sistema PPS per fotografi | Struttura, strategia e crescita</ai:description>
     <ai:language>it</ai:language>
   </url>
   <url>
@@ -1018,6 +1172,13 @@
     <ai:language>el</ai:language>
   </url>
   <url>
+    <loc>https://prophotoskills.com/el/1st-assistant_program/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-28</lastmod>
+    <ai:description>Πρόγραμμα 1st Assistant για φωτογράφους | Επιμόρφωση για βοηθούς φωτογράφων</ai:description>
+    <ai:language>el</ai:language>
+  </url>
+  <url>
     <loc>https://prophotoskills.com/el/about_us/</loc>
     <priority>0.6</priority>
     <lastmod>2026-11-22</lastmod>
@@ -1025,10 +1186,31 @@
     <ai:language>el</ai:language>
   </url>
   <url>
+    <loc>https://prophotoskills.com/el/affiliate/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-28</lastmod>
+    <ai:description>Πρόγραμμα συνεργατών ProPhotoSkills | Γίνε affiliate</ai:description>
+    <ai:language>el</ai:language>
+  </url>
+  <url>
     <loc>https://prophotoskills.com/el/equipment/</loc>
     <priority>0.6</priority>
     <lastmod>2026-11-22</lastmod>
     <ai:description>Στρατηγική εξοπλισμού για φωτογράφους | ProPhotoSkills</ai:description>
+    <ai:language>el</ai:language>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/el/faq/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-28</lastmod>
+    <ai:description>FAQ φωτογραφίας – Απαντήσεις για την επαγγελματική φωτογραφία</ai:description>
+    <ai:language>el</ai:language>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/el/guidelines/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-28</lastmod>
+    <ai:description>Αρχές της φωτογραφίας – 20 αποφθέγματα για επαγγελματικές εικόνες</ai:description>
     <ai:language>el</ai:language>
   </url>
   <url>
@@ -1078,6 +1260,13 @@
     <priority>0.6</priority>
     <lastmod>2026-11-22</lastmod>
     <ai:description>Βελτίωσε τις φωτογραφικές σου δεξιότητες | ProPhotoSkills</ai:description>
+    <ai:language>el</ai:language>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/el/system/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-28</lastmod>
+    <ai:description>Σύστημα PPS για φωτογράφους | Δομή, στρατηγική &amp; ανάπτυξη</ai:description>
     <ai:language>el</ai:language>
   </url>
   <url>
@@ -1144,6 +1333,13 @@
     <ai:language>ja</ai:language>
   </url>
   <url>
+    <loc>https://prophotoskills.com/ja/1st-assistant_program/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-28</lastmod>
+    <ai:description>フォトグラファー向け1st Assistantプログラム | フォトアシスタントのためのスキルアップ</ai:description>
+    <ai:language>ja</ai:language>
+  </url>
+  <url>
     <loc>https://prophotoskills.com/ja/about_us/</loc>
     <priority>0.6</priority>
     <lastmod>2026-11-22</lastmod>
@@ -1151,10 +1347,31 @@
     <ai:language>ja</ai:language>
   </url>
   <url>
+    <loc>https://prophotoskills.com/ja/affiliate/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-28</lastmod>
+    <ai:description>ProPhotoSkillsパートナープログラム | アフィリエイトになる</ai:description>
+    <ai:language>ja</ai:language>
+  </url>
+  <url>
     <loc>https://prophotoskills.com/ja/equipment/</loc>
     <priority>0.6</priority>
     <lastmod>2026-11-22</lastmod>
     <ai:description>フォトグラファーのための機材戦略 | ProPhotoSkills</ai:description>
+    <ai:language>ja</ai:language>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/ja/faq/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-28</lastmod>
+    <ai:description>写真FAQ – プロフェッショナル写真についての回答</ai:description>
+    <ai:language>ja</ai:language>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/ja/guidelines/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-28</lastmod>
+    <ai:description>写真の原則――プロの写真のための20の格言</ai:description>
     <ai:language>ja</ai:language>
   </url>
   <url>
@@ -1204,6 +1421,13 @@
     <priority>0.6</priority>
     <lastmod>2026-11-22</lastmod>
     <ai:description>写真スキルを高める | ProPhotoSkills</ai:description>
+    <ai:language>ja</ai:language>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/ja/system/</loc>
+    <priority>0.6</priority>
+    <lastmod>2026-11-28</lastmod>
+    <ai:description>フォトグラファーのためのPPSシステム | 構造、戦略、成長</ai:description>
     <ai:language>ja</ai:language>
   </url>
   <url>

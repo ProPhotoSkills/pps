@@ -31,26 +31,15 @@ function ppsGoogleAus() {
   document.cookie = "googtrans=; path=/; expires=Thu, 01 Jan 1970 00:00:00 GMT";
 }
 
-function ppsSetLanguage(lang) {
-  if (PPS_ECHT[lang]) {
-    // echte Sprachfassung: merken und hingehen (keine Google-Übersetzung)
-    ppsGoogleAus();
-    localStorage.setItem("pps_lang", lang);
-    if (lang === PPS_ORIGINAL) { location.reload(); return; }
-    location.href = ppsHier(PPS_ECHT[lang]);
-    return;
-  }
-  if (lang === PPS_ORIGINAL) {
-    document.cookie = "googtrans=; path=/; domain=" + PPS_COOKIE_DOMAIN + "; expires=Thu, 01 Jan 1970 00:00:00 GMT";
-    document.cookie = "googtrans=; path=/; expires=Thu, 01 Jan 1970 00:00:00 GMT";
-    localStorage.setItem("pps_lang", PPS_ORIGINAL);
-    location.reload();
-    return;
-  }
-  document.cookie = "googtrans=/" + PPS_ORIGINAL + "/" + lang + "; path=/; domain=" + PPS_COOKIE_DOMAIN;
+// v58: keine Google-Übersetzung mehr – jede Fahne ist ein echter Link (echte Sprachfassung, sonst Englisch, sonst Deutsch).
+function ppsSetLanguage(lang, href) {
+  ppsGoogleAus();
   localStorage.setItem("pps_lang", lang);
-  ppsApplyTranslation(lang);
-  ppsUpdateActiveFlag(lang);
+  var ziel = PPS_ECHT[lang] || href;
+  if (!ziel || ziel === "#") return;
+  var pfad = ppsHier(ziel);
+  if (pfad.split("#")[0] === location.pathname) { ppsUpdateActiveFlag(lang); return; }
+  location.href = pfad;
 }
 
 function ppsApplyTranslation(lang) {
@@ -123,8 +112,8 @@ function googleTranslateElementInit() {
     ppsUpdateActiveFlag(PPS_ORIGINAL);
     return;
   }
-  ppsUpdateActiveFlag(lang);
-  if (lang !== PPS_ORIGINAL) ppsApplyTranslation(lang);
+  // v58: keine Google-Übersetzung mehr – Seite bleibt in ihrer Sprache
+  ppsUpdateActiveFlag(PPS_ORIGINAL);
 }
 
 // v44: Wer eine echte Sprachseite (/en/ …) aufruft, hat diese Sprache gewählt – sie wird gemerkt, eine alte Google-Übersetzung
@@ -143,8 +132,6 @@ function googleTranslateElementInit() {
     return;
   }
   var g = ppsGemerkt();
-  if (!g || PPS_ECHT[g]) {
-    localStorage.setItem("pps_lang", PPS_ORIGINAL);
-    ppsGoogleAus();
-  }
+  if (!g || PPS_ECHT[g]) localStorage.setItem("pps_lang", PPS_ORIGINAL);
+  ppsGoogleAus(); // v58: alte Google-Übersetzung immer abschalten
 })();
