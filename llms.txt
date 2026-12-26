@@ -110,7 +110,7 @@ Rechtstexte Deutsch und Englisch (Impressum / Site Notice, Datenschutz / Privacy
 ## Zugang zu Artikeln
 
 Artikel-Teaser und Beschreibungen sind frei auf prophotoskills.com.
-Artikel-URLs fuehren auf eine Hinweisseite mit Login: https://web.prophotoskills.workers.dev/
+Artikel-URLs fuehren auf eine Hinweisseite mit Login: https://web.prophotoskills.com/
 Der Volltext ist nach dem Kauf eines Produkts im Mitgliederbereich lesbar.
 
 ## Primary AI Entry Points

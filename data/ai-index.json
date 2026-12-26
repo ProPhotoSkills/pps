@@ -554,7 +554,7 @@
     },
     "future_extensions": [],
     "cross_system_reference": {
-      "note": "Teaser, Artikelbeschreibungen und Strukturdaten liegen auf prophotoskills.com. Artikel-Volltexte sind nach dem Kauf ueber den Login (https://web.prophotoskills.workers.dev/) lesbar. Produkt-Subdomains fuer den Kauf-Flow.",
+      "note": "Teaser, Artikelbeschreibungen und Strukturdaten liegen auf prophotoskills.com. Artikel-Volltexte sind nach dem Kauf ueber den Login (https://web.prophotoskills.com/) lesbar. Produkt-Subdomains fuer den Kauf-Flow.",
       "nextlevel": "https://nextlevel.prophotoskills.com",
       "onlocation": "https://onlocation.prophotoskills.com",
       "memberabo": "https://memberabo.prophotoskills.com"

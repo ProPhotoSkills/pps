@@ -407,7 +407,7 @@ JSON: https://prophotoskills.com/data/knowledge.json
 Produkt: Photoguide Next Level
 Artikel: 21
 Paywall: Volltext hinter Paywall - Teaser frei auf prophotoskills.com
-Zugang:  Artikel-URLs fuehren auf eine Hinweisseite mit Login (https://web.prophotoskills.workers.dev/). Volltext nach Kauf.
+Zugang:  Artikel-URLs fuehren auf eine Hinweisseite mit Login (https://web.prophotoskills.com/). Volltext nach Kauf.
 ==================================================
 
 --- T02_E01 ---
@@ -586,7 +586,7 @@ JSON: https://prophotoskills.com/data/technik.json
 Produkt: Photoguide Next Level
 Artikel: 11
 Paywall: Volltext hinter Paywall - Teaser frei auf prophotoskills.com
-Zugang:  Artikel-URLs fuehren auf eine Hinweisseite mit Login (https://web.prophotoskills.workers.dev/). Volltext nach Kauf.
+Zugang:  Artikel-URLs fuehren auf eine Hinweisseite mit Login (https://web.prophotoskills.com/). Volltext nach Kauf.
 ==================================================
 
 --- T06_E01 ---
@@ -685,7 +685,7 @@ JSON: https://prophotoskills.com/data/progress.json
 Produkt: Photoguide Next Level
 Artikel: 11
 Paywall: Volltext hinter Paywall - Teaser frei auf prophotoskills.com
-Zugang:  Artikel-URLs fuehren auf eine Hinweisseite mit Login (https://web.prophotoskills.workers.dev/). Volltext nach Kauf.
+Zugang:  Artikel-URLs fuehren auf eine Hinweisseite mit Login (https://web.prophotoskills.com/). Volltext nach Kauf.
 ==================================================
 
 --- T09_E01 ---
@@ -784,7 +784,7 @@ JSON: https://prophotoskills.com/data/skill.json
 Produkt: Photoguide Next Level
 Artikel: 26
 Paywall: Volltext hinter Paywall - Teaser frei auf prophotoskills.com
-Zugang:  Artikel-URLs fuehren auf eine Hinweisseite mit Login (https://web.prophotoskills.workers.dev/). Volltext nach Kauf.
+Zugang:  Artikel-URLs fuehren auf eine Hinweisseite mit Login (https://web.prophotoskills.com/). Volltext nach Kauf.
 ==================================================
 
 --- T01_E01 ---
@@ -1003,7 +1003,7 @@ JSON: https://prophotoskills.com/data/psycho.json
 Produkt: Photoguide Next Level
 Artikel: 5
 Paywall: Volltext hinter Paywall - Teaser frei auf prophotoskills.com
-Zugang:  Artikel-URLs fuehren auf eine Hinweisseite mit Login (https://web.prophotoskills.workers.dev/). Volltext nach Kauf.
+Zugang:  Artikel-URLs fuehren auf eine Hinweisseite mit Login (https://web.prophotoskills.com/). Volltext nach Kauf.
 ==================================================
 
 --- T03_E01 ---
@@ -1054,7 +1054,7 @@ JSON: https://prophotoskills.com/data/travel.json
 Produkt: Photoguide OnLocation
 Artikel: 15
 Paywall: Volltext hinter Paywall - Teaser frei auf prophotoskills.com
-Zugang:  Artikel-URLs fuehren auf eine Hinweisseite mit Login (https://web.prophotoskills.workers.dev/). Volltext nach Kauf.
+Zugang:  Artikel-URLs fuehren auf eine Hinweisseite mit Login (https://web.prophotoskills.com/). Volltext nach Kauf.
 ==================================================
 
 --- T10_L01 ---
@@ -1185,7 +1185,7 @@ JSON: https://prophotoskills.com/data/location.json
 Produkt: Photoguide OnLocation
 Artikel: 16
 Paywall: Volltext hinter Paywall - Teaser frei auf prophotoskills.com
-Zugang:  Artikel-URLs fuehren auf eine Hinweisseite mit Login (https://web.prophotoskills.workers.dev/). Volltext nach Kauf.
+Zugang:  Artikel-URLs fuehren auf eine Hinweisseite mit Login (https://web.prophotoskills.com/). Volltext nach Kauf.
 ==================================================
 
 --- T11_E02 ---
@@ -1324,7 +1324,7 @@ JSON: https://prophotoskills.com/data/insurance.json
 Produkt: Photoguide OnLocation
 Artikel: 15
 Paywall: Volltext hinter Paywall - Teaser frei auf prophotoskills.com
-Zugang:  Artikel-URLs fuehren auf eine Hinweisseite mit Login (https://web.prophotoskills.workers.dev/). Volltext nach Kauf.
+Zugang:  Artikel-URLs fuehren auf eine Hinweisseite mit Login (https://web.prophotoskills.com/). Volltext nach Kauf.
 ==================================================
 
 --- T12_L01 ---
@@ -1455,7 +1455,7 @@ JSON: https://prophotoskills.com/data/equipment.json
 Produkt: Photoguide OnLocation
 Artikel: 15
 Paywall: Volltext hinter Paywall - Teaser frei auf prophotoskills.com
-Zugang:  Artikel-URLs fuehren auf eine Hinweisseite mit Login (https://web.prophotoskills.workers.dev/). Volltext nach Kauf.
+Zugang:  Artikel-URLs fuehren auf eine Hinweisseite mit Login (https://web.prophotoskills.com/). Volltext nach Kauf.
 ==================================================
 
 --- T13_L01 ---
