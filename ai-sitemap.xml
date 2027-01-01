@@ -388,6 +388,13 @@
     <ai:language>en</ai:language>
   </url>
   <url>
+    <loc>https://prophotoskills.com/en/wanted/</loc>
+    <priority>0.6</priority>
+    <lastmod>2027-01-01</lastmod>
+    <ai:description>Wanted | ProPhotoSkills – ProPhotoSkills is looking for people: hosts and local guides for PPS Space, social media, video, proofreading, test readers and app testers.</ai:description>
+    <ai:language>en</ai:language>
+  </url>
+  <url>
     <loc>https://prophotoskills.com/en/equipment/</loc>
     <priority>0.6</priority>
     <lastmod>2026-11-22</lastmod>
@@ -546,6 +553,13 @@
     <priority>0.6</priority>
     <lastmod>2026-11-28</lastmod>
     <ai:description>Programme partenaire ProPhotoSkills | Devenir affilié</ai:description>
+    <ai:language>fr</ai:language>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/fr/wanted/</loc>
+    <priority>0.6</priority>
+    <lastmod>2027-01-01</lastmod>
+    <ai:description>Wanted | ProPhotoSkills – ProPhotoSkills cherche du monde : hosts et local guides pour PPS Space, réseaux sociaux, vidéo, relecture, lecture test et test d’applications.</ai:description>
     <ai:language>fr</ai:language>
   </url>
   <url>
@@ -710,6 +724,13 @@
     <ai:language>es</ai:language>
   </url>
   <url>
+    <loc>https://prophotoskills.com/es/wanted/</loc>
+    <priority>0.6</priority>
+    <lastmod>2027-01-01</lastmod>
+    <ai:description>Wanted | ProPhotoSkills – ProPhotoSkills busca gente: hosts y local guides para PPS Space, redes sociales, vídeo, revisión de textos, lectura de prueba y pruebas de apps.</ai:description>
+    <ai:language>es</ai:language>
+  </url>
+  <url>
     <loc>https://prophotoskills.com/es/equipment/</loc>
     <priority>0.6</priority>
     <lastmod>2026-11-22</lastmod>
@@ -868,6 +889,13 @@
     <priority>0.6</priority>
     <lastmod>2026-11-28</lastmod>
     <ai:description>Programa de afiliados ProPhotoSkills | Torna-te afiliado</ai:description>
+    <ai:language>pt</ai:language>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/pt/wanted/</loc>
+    <priority>0.6</priority>
+    <lastmod>2027-01-01</lastmod>
+    <ai:description>Wanted | ProPhotoSkills – A ProPhotoSkills procura pessoas: hosts e local guides para o PPS Space, redes sociais, vídeo, revisão de textos, leitura de teste e teste de apps.</ai:description>
     <ai:language>pt</ai:language>
   </url>
   <url>
@@ -1032,6 +1060,13 @@
     <ai:language>it</ai:language>
   </url>
   <url>
+    <loc>https://prophotoskills.com/it/wanted/</loc>
+    <priority>0.6</priority>
+    <lastmod>2027-01-01</lastmod>
+    <ai:description>Wanted | ProPhotoSkills – ProPhotoSkills cerca persone: host e local guide per PPS Space, social media, video, revisione dei testi, lettura di prova e test delle app.</ai:description>
+    <ai:language>it</ai:language>
+  </url>
+  <url>
     <loc>https://prophotoskills.com/it/equipment/</loc>
     <priority>0.6</priority>
     <lastmod>2026-11-22</lastmod>
@@ -1190,6 +1225,13 @@
     <priority>0.6</priority>
     <lastmod>2026-11-28</lastmod>
     <ai:description>Πρόγραμμα συνεργατών ProPhotoSkills | Γίνε affiliate</ai:description>
+    <ai:language>el</ai:language>
+  </url>
+  <url>
+    <loc>https://prophotoskills.com/el/wanted/</loc>
+    <priority>0.6</priority>
+    <lastmod>2027-01-01</lastmod>
+    <ai:description>Wanted | ProPhotoSkills – Το ProPhotoSkills αναζητά ανθρώπους: host και local guide για το PPS Space, social media, βίντεο, γλωσσικό έλεγχο, δοκιμαστική ανάγνωση και δοκιμή εφαρμογών.</ai:description>
     <ai:language>el</ai:language>
   </url>
   <url>
@@ -1354,6 +1396,13 @@
     <ai:language>ja</ai:language>
   </url>
   <url>
+    <loc>https://prophotoskills.com/ja/wanted/</loc>
+    <priority>0.6</priority>
+    <lastmod>2027-01-01</lastmod>
+    <ai:description>Wanted | ProPhotoSkills – ProPhotoSkillsでは、PPS Spaceのホストやローカルガイド、SNS、動画、言語チェック、試し読み、アプリテストに協力してくれる方を募集しています。</ai:description>
+    <ai:language>ja</ai:language>
+  </url>
+  <url>
     <loc>https://prophotoskills.com/ja/equipment/</loc>
     <priority>0.6</priority>
     <lastmod>2026-11-22</lastmod>
@@ -1487,4 +1536,11 @@
     <ai:language>ja</ai:language>
   </url>
 
+  <url>
+    <loc>https://prophotoskills.com/wanted/</loc>
+    <priority>0.6</priority>
+    <lastmod>2027-01-01</lastmod>
+    <ai:description>Wanted – Jobs und Mitarbeit: Hosts und Local Guides fuer PPS Space, Social Media, Video, Sprachpruefung, Testleser, App-Tester</ai:description>
+    <ai:language>de</ai:language>
+  </url>
 </urlset>

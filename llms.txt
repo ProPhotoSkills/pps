@@ -137,7 +137,7 @@ Italiano (it)
   Start:   https://prophotoskills.com/ja/
   Module:  https://prophotoskills.com/ja/knowledge/ https://prophotoskills.com/ja/technik/ https://prophotoskills.com/ja/progress/ https://prophotoskills.com/ja/skill/ https://prophotoskills.com/ja/psycho/ https://prophotoskills.com/ja/travel/ https://prophotoskills.com/ja/location/ https://prophotoskills.com/ja/insurance/ https://prophotoskills.com/ja/equipment/
 
-Zusaetzlich in allen Sprachen: About Us, Shop, FAQ, PPS System, Guidelines, 1st Assistant Program, Affiliate (/<sprache>/about_us/, /<sprache>/shop/, /<sprache>/faq/, /<sprache>/system/, /<sprache>/guidelines/, /<sprache>/1st-assistant_program/, /<sprache>/affiliate/).
+Zusaetzlich in allen Sprachen: About Us, Shop, FAQ, PPS System, Guidelines, 1st Assistant Program, Affiliate, Wanted (/<sprache>/about_us/, /<sprache>/shop/, /<sprache>/faq/, /<sprache>/system/, /<sprache>/guidelines/, /<sprache>/1st-assistant_program/, /<sprache>/affiliate/, /<sprache>/wanted/).
 Rechtstexte Deutsch und Englisch (Impressum / Site Notice, Datenschutz / Privacy Policy). Photoguide Beginner und die 27 Systemseiten nur Deutsch.
 
 ## Discovery Files
