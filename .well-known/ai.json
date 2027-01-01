@@ -1,6 +1,6 @@
 {
   "name": "ProPhotoSkills",
-  "version": "1.3",
+  "version": "1.4",
   "domain": "https://prophotoskills.com",
   "language": "de",
   "languages": [
@@ -84,6 +84,94 @@
         "EQUIPMENT"
       ],
       "price": "300 EUR"
+    }
+  ],
+  "apps": [
+    {
+      "name": "PPS Coach",
+      "url": "https://coach.prophotoskills.com/",
+      "description": "KI-Coach fuer professionelle Fotografie. Antwortet im Stil von Eric P. auf Grundlage der 135 ProPhotoSkills-Artikel aus 9 Modulen.",
+      "access": "10 Fragen gratis mit kostenlosem ProPhotoSkills-Konto",
+      "languages": [
+        "de",
+        "en",
+        "fr",
+        "it",
+        "es",
+        "pt"
+      ],
+      "llms_txt": "https://coach.prophotoskills.com/llms.txt",
+      "ai_json": "https://coach.prophotoskills.com/.well-known/ai.json",
+      "google_play": "https://play.google.com/store/apps/details?id=com.prophotoskills.coach"
+    },
+    {
+      "name": "PPS Books",
+      "url": "https://books.prophotoskills.com/",
+      "description": "Lese-App fuer die Photoguides Next Level, On Location und Beginner, im Browser oder in der App.",
+      "access": "Wissensseiten frei. Photoguide Beginner gratis mit kostenlosem Konto. Next Level und On Location nach dem Kauf",
+      "languages": [
+        "de",
+        "en",
+        "fr",
+        "it",
+        "es",
+        "pt",
+        "el",
+        "ja"
+      ],
+      "llms_txt": "https://books.prophotoskills.com/llms.txt",
+      "ai_json": "https://books.prophotoskills.com/.well-known/ai.json",
+      "google_play": "https://play.google.com/store/apps/details?id=com.prophotoskills.books"
+    },
+    {
+      "name": "PPS Lens",
+      "url": "https://lens.prophotoskills.com/",
+      "description": "KI-Fotokritik: Foto hochladen, Bewertung von 0 bis 10 fuer Komposition, Licht, Schaerfe und Farbe, dazu drei konkrete Tipps und ein passender Look.",
+      "access": "20 Bewertungen im Monat mit kostenlosem Konto, 300 im Monat mit MemberAbo",
+      "languages": [
+        "de",
+        "en",
+        "fr",
+        "it",
+        "es",
+        "pt",
+        "el",
+        "ja"
+      ],
+      "llms_txt": "https://lens.prophotoskills.com/llms.txt",
+      "ai_json": "https://lens.prophotoskills.com/.well-known/ai.json",
+      "google_play": "https://play.google.com/store/apps/details?id=com.prophotoskills.lens"
+    },
+    {
+      "name": "PPS Scout",
+      "url": "https://scout.prophotoskills.com/",
+      "description": "Location-Scouting: Ort mit Foto, GPS, Blickrichtung und diktierter Notiz speichern, Licht einschaetzen, Foto in eine Layout-Vorlage setzen.",
+      "access": "Ohne Konto nutzbar. KI-Analysen: 5 ohne Konto, 20 im Monat mit kostenlosem Konto, 300 im Monat mit MemberAbo",
+      "languages": [
+        "de",
+        "en",
+        "fr",
+        "it",
+        "es",
+        "pt",
+        "el",
+        "ja"
+      ],
+      "llms_txt": "https://scout.prophotoskills.com/llms.txt",
+      "ai_json": "https://scout.prophotoskills.com/.well-known/ai.json",
+      "google_play": "https://play.google.com/store/apps/details?id=com.prophotoskills.scout"
+    },
+    {
+      "name": "PPS Space",
+      "url": "https://space.prophotoskills.com/",
+      "description": "Internationales Netzwerk fuer Kreative aus Foto, Video, Film, TV und Broadcast: fragen, Arbeiten zeigen, Crew und Hilfe vor Ort finden.",
+      "access": "Lesen ohne Konto. Schreiben, Abstimmen und Melden mit kostenlosem Konto",
+      "languages": [
+        "de",
+        "en"
+      ],
+      "llms_txt": "https://space.prophotoskills.com/llms.txt",
+      "ai_json": "https://space.prophotoskills.com/.well-known/ai.json"
     }
   ],
   "llms_txt": "https://prophotoskills.com/llms.txt",

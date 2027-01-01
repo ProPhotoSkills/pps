@@ -1,6 +1,6 @@
 # ProPhotoSkills | llms-full.txt
 # https://prophotoskills.com
-# Vollstaendiger KI-Kontext - Version 2.5 - 2026-11-22
+# Vollstaendiger KI-Kontext - Version 2.6 - 2026-12-31
 # Author: Eric P. | Language: de (Original) + en, fr, es, pt, it, el, ja
 
 ==========================
@@ -26,7 +26,7 @@ Name:        ProPhotoSkills
 Domain:      https://prophotoskills.com
 Author:      Eric P.
 Language:    de (Originaltexte). Eigene Sprachfassungen (Startseite, 9 Module, 6 Artikel): en, fr, es, pt, it, el, ja unter /<sprache>/ – siehe "Sprachfassungen"
-Type:        Professionelle Fotografie Weiterbildung - 9 Module, 135 Artikel, 3 Produkte
+Type:        Professionelle Fotografie Weiterbildung - 9 Module, 135 Artikel, 3 Produkte, 5 Apps
 Brand Root:  ProPhotoSkills ist die Hauptdomain - alle Subdomains sind gleichrangige Produkte
 
 Core Statement:
@@ -146,6 +146,49 @@ ProPhotoSkills MemberAbo
   LLMs:     https://memberabo.prophotoskills.com/llms.txt
   Language: de, en, fr, es, it, pt
   Module:   Alle 9
+
+==========================
+APPS (5)
+==========================
+
+PPS Coach
+  URL:      https://coach.prophotoskills.com/
+  Zweck:    KI-Coach fuer professionelle Fotografie. Antwortet im Stil von Eric P. auf Grundlage der 135 ProPhotoSkills-Artikel aus 9 Modulen.
+  Zugang:   10 Fragen gratis mit kostenlosem ProPhotoSkills-Konto
+  Sprachen: de, en, fr, it, es, pt
+  Play:     https://play.google.com/store/apps/details?id=com.prophotoskills.coach
+  LLMs:     https://coach.prophotoskills.com/llms.txt
+
+PPS Books
+  URL:      https://books.prophotoskills.com/
+  Zweck:    Lese-App fuer die Photoguides Next Level, On Location und Beginner, im Browser oder in der App.
+  Zugang:   Wissensseiten frei. Photoguide Beginner gratis mit kostenlosem Konto. Next Level und On Location nach dem Kauf
+  Sprachen: de, en, fr, it, es, pt, el, ja
+  Play:     https://play.google.com/store/apps/details?id=com.prophotoskills.books
+  LLMs:     https://books.prophotoskills.com/llms.txt
+
+PPS Lens
+  URL:      https://lens.prophotoskills.com/
+  Zweck:    KI-Fotokritik: Foto hochladen, Bewertung von 0 bis 10 fuer Komposition, Licht, Schaerfe und Farbe, dazu drei konkrete Tipps und ein passender Look.
+  Zugang:   20 Bewertungen im Monat mit kostenlosem Konto, 300 im Monat mit MemberAbo
+  Sprachen: de, en, fr, it, es, pt, el, ja
+  Play:     https://play.google.com/store/apps/details?id=com.prophotoskills.lens
+  LLMs:     https://lens.prophotoskills.com/llms.txt
+
+PPS Scout
+  URL:      https://scout.prophotoskills.com/
+  Zweck:    Location-Scouting: Ort mit Foto, GPS, Blickrichtung und diktierter Notiz speichern, Licht einschaetzen, Foto in eine Layout-Vorlage setzen.
+  Zugang:   Ohne Konto nutzbar. KI-Analysen: 5 ohne Konto, 20 im Monat mit kostenlosem Konto, 300 im Monat mit MemberAbo
+  Sprachen: de, en, fr, it, es, pt, el, ja
+  Play:     https://play.google.com/store/apps/details?id=com.prophotoskills.scout
+  LLMs:     https://scout.prophotoskills.com/llms.txt
+
+PPS Space
+  URL:      https://space.prophotoskills.com/
+  Zweck:    Internationales Netzwerk fuer Kreative aus Foto, Video, Film, TV und Broadcast: fragen, Arbeiten zeigen, Crew und Hilfe vor Ort finden.
+  Zugang:   Lesen ohne Konto. Schreiben, Abstimmen und Melden mit kostenlosem Konto
+  Sprachen: de, en
+  LLMs:     https://space.prophotoskills.com/llms.txt
 
 ==========================
 WEITERE PROPHOTOSKILLS ANGEBOTE

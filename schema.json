@@ -260,6 +260,112 @@
       "description": "135 Artikel in 9 Modulen – Weiterbildung fuer professionelle Fotografen.",
       "inLanguage": "de",
       "dateModified": "2026-06-10"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://coach.prophotoskills.com/#app",
+      "name": "PPS Coach",
+      "url": "https://coach.prophotoskills.com/",
+      "description": "KI-Coach fuer professionelle Fotografie. Antwortet im Stil von Eric P. auf Grundlage der 135 ProPhotoSkills-Artikel aus 9 Modulen.",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Web, Android",
+      "inLanguage": [
+        "de",
+        "en",
+        "fr",
+        "it",
+        "es",
+        "pt"
+      ],
+      "publisher": {
+        "@id": "https://prophotoskills.com/#organization"
+      },
+      "installUrl": "https://play.google.com/store/apps/details?id=com.prophotoskills.coach"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://books.prophotoskills.com/#app",
+      "name": "PPS Books",
+      "url": "https://books.prophotoskills.com/",
+      "description": "Lese-App fuer die Photoguides Next Level, On Location und Beginner, im Browser oder in der App.",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Web, Android",
+      "inLanguage": [
+        "de",
+        "en",
+        "fr",
+        "it",
+        "es",
+        "pt",
+        "el",
+        "ja"
+      ],
+      "publisher": {
+        "@id": "https://prophotoskills.com/#organization"
+      },
+      "installUrl": "https://play.google.com/store/apps/details?id=com.prophotoskills.books"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://lens.prophotoskills.com/#app",
+      "name": "PPS Lens",
+      "url": "https://lens.prophotoskills.com/",
+      "description": "KI-Fotokritik: Foto hochladen, Bewertung von 0 bis 10 fuer Komposition, Licht, Schaerfe und Farbe, dazu drei konkrete Tipps und ein passender Look.",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Web, Android",
+      "inLanguage": [
+        "de",
+        "en",
+        "fr",
+        "it",
+        "es",
+        "pt",
+        "el",
+        "ja"
+      ],
+      "publisher": {
+        "@id": "https://prophotoskills.com/#organization"
+      },
+      "installUrl": "https://play.google.com/store/apps/details?id=com.prophotoskills.lens"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://scout.prophotoskills.com/#app",
+      "name": "PPS Scout",
+      "url": "https://scout.prophotoskills.com/",
+      "description": "Location-Scouting: Ort mit Foto, GPS, Blickrichtung und diktierter Notiz speichern, Licht einschaetzen, Foto in eine Layout-Vorlage setzen.",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Web, Android",
+      "inLanguage": [
+        "de",
+        "en",
+        "fr",
+        "it",
+        "es",
+        "pt",
+        "el",
+        "ja"
+      ],
+      "publisher": {
+        "@id": "https://prophotoskills.com/#organization"
+      },
+      "installUrl": "https://play.google.com/store/apps/details?id=com.prophotoskills.scout"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://space.prophotoskills.com/#app",
+      "name": "PPS Space",
+      "url": "https://space.prophotoskills.com/",
+      "description": "Internationales Netzwerk fuer Kreative aus Foto, Video, Film, TV und Broadcast: fragen, Arbeiten zeigen, Crew und Hilfe vor Ort finden.",
+      "applicationCategory": "SocialNetworkingApplication",
+      "operatingSystem": "Web",
+      "inLanguage": [
+        "de",
+        "en"
+      ],
+      "publisher": {
+        "@id": "https://prophotoskills.com/#organization"
+      }
     }
   ]
 }
